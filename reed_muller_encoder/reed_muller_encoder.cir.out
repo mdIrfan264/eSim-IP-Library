@@ -1,0 +1,42 @@
+* c:\users\mdirf\onedrive\desktop\copy\esim-workspace\reed_muller_encoder\reed_muller_encoder.cir
+
+* u1  net-_u1-pad1_ net-_u1-pad1_ net-_u1-pad1_ net-_u1-pad1_ net-_u1-pad5_ net-_u1-pad6_ net-_u1-pad7_ net-_u1-pad8_ net-_u1-pad9_ net-_u1-pad10_ net-_u1-pad11_ net-_u1-pad12_ reed_muller_encoder
+* u3  in net-_u1-pad1_ adc_bridge_1
+v1  in gnd pulse(0v 5v 0.1n 0.1n 0.1n 5n 10n)
+* u4  net-_u1-pad5_ net-_u1-pad6_ net-_u1-pad7_ net-_u1-pad8_ net-_u1-pad9_ net-_u1-pad10_ net-_u1-pad11_ net-_u1-pad12_ c7 c6 c5 c4 c3 c2 c1 c0 dac_bridge_8
+* u5  c7 plot_v1
+* u6  c6 plot_v1
+* u7  c5 plot_v1
+* u8  c4 plot_v1
+* u9  c3 plot_v1
+* u10  c2 plot_v1
+* u11  c1 plot_v1
+* u12  c0 plot_v1
+* u2  in plot_v1
+a1 [net-_u1-pad1_ net-_u1-pad1_ net-_u1-pad1_ net-_u1-pad1_ ] [net-_u1-pad5_ net-_u1-pad6_ net-_u1-pad7_ net-_u1-pad8_ net-_u1-pad9_ net-_u1-pad10_ net-_u1-pad11_ net-_u1-pad12_ ] u1
+a2 [in ] [net-_u1-pad1_ ] u3
+a3 [net-_u1-pad5_ net-_u1-pad6_ net-_u1-pad7_ net-_u1-pad8_ net-_u1-pad9_ net-_u1-pad10_ net-_u1-pad11_ net-_u1-pad12_ ] [c7 c6 c5 c4 c3 c2 c1 c0 ] u4
+* Schematic Name:                             reed_muller_encoder, NgSpice Name: reed_muller_encoder
+.model u1 reed_muller_encoder(rise_delay=1.0e-9 fall_delay=1.0e-9 input_load=1.0e-12 instance_id=1 ) 
+* Schematic Name:                             adc_bridge_1, NgSpice Name: adc_bridge
+.model u3 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_8, NgSpice Name: dac_bridge
+.model u4 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+.tran 0.1e-09 100e-09 0e-09
+
+* Control Statements 
+.control
+run
+print allv > plot_data_v.txt
+print alli > plot_data_i.txt
+plot v(c7)
+plot v(c6)
+plot v(c5)
+plot v(c4)
+plot v(c3)
+plot v(c2)
+plot v(c1)
+plot v(c0)
+plot v(in)
+.endc
+.end

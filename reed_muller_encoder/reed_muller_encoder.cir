@@ -1,0 +1,23 @@
+* C:\Users\mdirf\OneDrive\Desktop\copy\eSim-Workspace\reed_muller_encoder\reed_muller_encoder.cir
+
+* EESchema Netlist Version 1.1 (Spice format) creation date: 06/27/26 14:12:04
+
+* To exclude a component from the Spice Netlist add [Spice_Netlist_Enabled] user FIELD set to: N
+* To reorder the component spice node sequence add [Spice_Node_Sequence] user FIELD and define sequence: 2,1,0
+
+* Sheet Name: /
+U1  Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad5_ Net-_U1-Pad6_ Net-_U1-Pad7_ Net-_U1-Pad8_ Net-_U1-Pad9_ Net-_U1-Pad10_ Net-_U1-Pad11_ Net-_U1-Pad12_ reed_muller_encoder		
+U3  in Net-_U1-Pad1_ adc_bridge_1		
+v1  in GND pulse		
+U4  Net-_U1-Pad5_ Net-_U1-Pad6_ Net-_U1-Pad7_ Net-_U1-Pad8_ Net-_U1-Pad9_ Net-_U1-Pad10_ Net-_U1-Pad11_ Net-_U1-Pad12_ c7 c6 c5 c4 c3 c2 c1 c0 dac_bridge_8		
+U5  c7 plot_v1		
+U6  c6 plot_v1		
+U7  c5 plot_v1		
+U8  c4 plot_v1		
+U9  c3 plot_v1		
+U10  c2 plot_v1		
+U11  c1 plot_v1		
+U12  c0 plot_v1		
+U2  in plot_v1		
+
+.end
