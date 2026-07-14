@@ -1,0 +1,15 @@
+* C:\Users\mdirf\OneDrive\Desktop\copy\eSim-Workspace\hazard_unit\hazard_unit.cir
+
+* EESchema Netlist Version 1.1 (Spice format) creation date: 06/17/26 12:38:16
+
+* To exclude a component from the Spice Netlist add [Spice_Netlist_Enabled] user FIELD set to: N
+* To reorder the component spice node sequence add [Spice_Node_Sequence] user FIELD and define sequence: 2,1,0
+
+* Sheet Name: /
+U1  Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad17_ hazard_unit		
+U2  Net-_U2-Pad1_ Net-_U1-Pad1_ adc_bridge_1		
+v1  Net-_U2-Pad1_ GND pulse		
+U3  Net-_U1-Pad17_ stall dac_bridge_1		
+U4  stall plot_v1		
+
+.end
