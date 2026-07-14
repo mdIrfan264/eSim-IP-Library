@@ -1,0 +1,86 @@
+* C:\Users\mdirf\OneDrive\Desktop\copy\eSim-Workspace\systolic\systolic.cir
+
+* EESchema Netlist Version 1.1 (Spice format) creation date: 06/08/26 11:42:49
+
+* To exclude a component from the Spice Netlist add [Spice_Netlist_Enabled] user FIELD set to: N
+* To reorder the component spice node sequence add [Spice_Node_Sequence] user FIELD and define sequence: 2,1,0
+
+* Sheet Name: /
+U1  Net-_U1-Pad1_ GND Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad67_ Net-_U1-Pad68_ Net-_U1-Pad69_ Net-_U1-Pad70_ Net-_U1-Pad71_ Net-_U1-Pad72_ Net-_U1-Pad73_ Net-_U1-Pad74_ Net-_U1-Pad75_ Net-_U1-Pad76_ Net-_U1-Pad77_ Net-_U1-Pad78_ Net-_U1-Pad79_ Net-_U1-Pad80_ Net-_U1-Pad81_ Net-_U1-Pad82_ Net-_U1-Pad83_ Net-_U1-Pad84_ Net-_U1-Pad85_ Net-_U1-Pad86_ Net-_U1-Pad87_ Net-_U1-Pad88_ Net-_U1-Pad89_ Net-_U1-Pad90_ Net-_U1-Pad91_ Net-_U1-Pad92_ Net-_U1-Pad93_ Net-_U1-Pad94_ Net-_U1-Pad95_ Net-_U1-Pad96_ Net-_U1-Pad97_ Net-_U1-Pad98_ Net-_U1-Pad99_ Net-_U1-Pad100_ Net-_U1-Pad101_ Net-_U1-Pad102_ Net-_U1-Pad103_ Net-_U1-Pad104_ Net-_U1-Pad105_ Net-_U1-Pad106_ Net-_U1-Pad107_ Net-_U1-Pad108_ Net-_U1-Pad109_ Net-_U1-Pad110_ Net-_U1-Pad111_ Net-_U1-Pad112_ Net-_U1-Pad113_ Net-_U1-Pad114_ Net-_U1-Pad115_ Net-_U1-Pad116_ Net-_U1-Pad117_ Net-_U1-Pad118_ Net-_U1-Pad119_ Net-_U1-Pad120_ Net-_U1-Pad121_ Net-_U1-Pad122_ Net-_U1-Pad123_ Net-_U1-Pad124_ Net-_U1-Pad125_ Net-_U1-Pad126_ Net-_U1-Pad127_ Net-_U1-Pad128_ Net-_U1-Pad129_ Net-_U1-Pad130_ systolic_2x2		
+U2  in Net-_U1-Pad1_ adc_bridge_1		
+v1  in GND pulse		
+U3  Net-_U1-Pad67_ Net-_U1-Pad68_ Net-_U1-Pad69_ Net-_U1-Pad70_ Net-_U1-Pad71_ Net-_U1-Pad72_ Net-_U1-Pad73_ Net-_U1-Pad74_ c0015 c0014 c0013 c0012 c0011 c0010 c009 c008 dac_bridge_8		
+U4  Net-_U1-Pad75_ Net-_U1-Pad76_ Net-_U1-Pad77_ Net-_U1-Pad78_ Net-_U1-Pad79_ Net-_U1-Pad80_ Net-_U1-Pad81_ Net-_U1-Pad82_ c007 c006 c005 c004 c003 c002 c001 c000 dac_bridge_8		
+U5  Net-_U1-Pad83_ Net-_U1-Pad84_ Net-_U1-Pad85_ Net-_U1-Pad86_ Net-_U1-Pad87_ Net-_U1-Pad88_ Net-_U1-Pad89_ Net-_U1-Pad90_ c0115 c0114 c0113 c0112 c0111 c0110 c019 c018 dac_bridge_8		
+U6  Net-_U1-Pad91_ Net-_U1-Pad92_ Net-_U1-Pad93_ Net-_U1-Pad94_ Net-_U1-Pad95_ Net-_U1-Pad96_ Net-_U1-Pad97_ Net-_U1-Pad98_ c017 c016 c015 c014 c013 c012 c011 c010 dac_bridge_8		
+U7  Net-_U1-Pad99_ Net-_U1-Pad100_ Net-_U1-Pad101_ Net-_U1-Pad102_ Net-_U1-Pad103_ Net-_U1-Pad104_ Net-_U1-Pad105_ Net-_U1-Pad106_ c1015 c1014 c1013 c1012 c1011 c1010 c109 c108 dac_bridge_8		
+U8  Net-_U1-Pad107_ Net-_U1-Pad108_ Net-_U1-Pad109_ Net-_U1-Pad110_ Net-_U1-Pad111_ Net-_U1-Pad112_ Net-_U1-Pad113_ Net-_U1-Pad114_ c107 c106 c105 c104 c103 c102 c101 c100 dac_bridge_8		
+U9  Net-_U1-Pad115_ Net-_U1-Pad116_ Net-_U1-Pad117_ Net-_U1-Pad118_ Net-_U1-Pad119_ Net-_U1-Pad120_ Net-_U1-Pad121_ Net-_U1-Pad122_ c1115 c1114 c1113 c1112 c1111 c1110 c119 c118 dac_bridge_8		
+U10  Net-_U1-Pad123_ Net-_U1-Pad124_ Net-_U1-Pad125_ Net-_U1-Pad126_ Net-_U1-Pad127_ Net-_U1-Pad128_ Net-_U1-Pad129_ Net-_U1-Pad130_ c117 c116 c115 c114 c113 c112 c111 c110 dac_bridge_8		
+U11  c0015 plot_v1		
+U12  c0014 plot_v1		
+U14  c0013 plot_v1		
+U16  c0012 plot_v1		
+U18  c0011 plot_v1		
+U20  c0010 plot_v1		
+U22  c009 plot_v1		
+U24  c008 plot_v1		
+U26  c007 plot_v1		
+U28  c006 plot_v1		
+U30  c005 plot_v1		
+U31  c004 plot_v1		
+U34  c003 plot_v1		
+U36  c002 plot_v1		
+U38  c001 plot_v1		
+U40  c000 plot_v1		
+U42  c0115 plot_v1		
+U44  c0114 plot_v1		
+U46  c0113 plot_v1		
+U48  c0112 plot_v1		
+U50  c0111 plot_v1		
+U52  c0110 plot_v1		
+U55  c019 plot_v1		
+U57  c018 plot_v1		
+U59  c017 plot_v1		
+U62  c016 plot_v1		
+U64  c015 plot_v1		
+U66  c014 plot_v1		
+U68  c013 plot_v1		
+U71  c012 plot_v1		
+U73  c011 plot_v1		
+U74  c010 plot_v1		
+U13  c1015 plot_v1		
+U15  c1014 plot_v1		
+U17  c1013 plot_v1		
+U19  c1012 plot_v1		
+U21  c1011 plot_v1		
+U23  c1010 plot_v1		
+U25  c109 plot_v1		
+U27  c108 plot_v1		
+U29  c107 plot_v1		
+U32  c106 plot_v1		
+U33  c105 plot_v1		
+U35  c104 plot_v1		
+U37  c103 plot_v1		
+U39  c102 plot_v1		
+U41  c101 plot_v1		
+U43  c100 plot_v1		
+U45  c1115 plot_v1		
+U47  c1114 plot_v1		
+U49  c1113 plot_v1		
+U51  c1112 plot_v1		
+U53  c1111 plot_v1		
+U54  c1110 plot_v1		
+U56  c119 plot_v1		
+U58  c118 plot_v1		
+U60  c117 plot_v1		
+U61  c116 plot_v1		
+U63  c115 plot_v1		
+U65  c114 plot_v1		
+U67  c113 plot_v1		
+U69  c112 plot_v1		
+U70  c111 plot_v1		
+U72  c110 plot_v1		
+U75  in plot_v1		
+
+.end
