@@ -1,0 +1,51 @@
+* C:\Users\mdirf\OneDrive\Desktop\copy\eSim-Workspace\icache_controller\icache_controller.cir
+
+* EESchema Netlist Version 1.1 (Spice format) creation date: 06/17/26 12:20:34
+
+* To exclude a component from the Spice Netlist add [Spice_Netlist_Enabled] user FIELD set to: N
+* To reorder the component spice node sequence add [Spice_Node_Sequence] user FIELD and define sequence: 2,1,0
+
+* Sheet Name: /
+U1  Net-_U1-Pad1_ Net-_U1-Pad2_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad43_ Net-_U1-Pad44_ Net-_U1-Pad45_ Net-_U1-Pad46_ Net-_U1-Pad47_ Net-_U1-Pad48_ Net-_U1-Pad49_ Net-_U1-Pad50_ Net-_U1-Pad51_ Net-_U1-Pad52_ Net-_U1-Pad53_ Net-_U1-Pad54_ Net-_U1-Pad55_ Net-_U1-Pad56_ Net-_U1-Pad57_ Net-_U1-Pad58_ Net-_U1-Pad59_ Net-_U1-Pad60_ Net-_U1-Pad61_ Net-_U1-Pad62_ Net-_U1-Pad63_ Net-_U1-Pad64_ Net-_U1-Pad65_ Net-_U1-Pad66_ Net-_U1-Pad67_ Net-_U1-Pad68_ Net-_U1-Pad69_ Net-_U1-Pad70_ Net-_U1-Pad71_ Net-_U1-Pad72_ Net-_U1-Pad73_ Net-_U1-Pad74_ Net-_U1-Pad75_ icache_controller		
+U2  Net-_U2-Pad1_ GND Net-_U1-Pad1_ Net-_U1-Pad2_ adc_bridge_2		
+v1  Net-_U2-Pad1_ GND pulse		
+U3  Net-_U1-Pad43_ Net-_U1-Pad44_ Net-_U1-Pad45_ Net-_U1-Pad46_ Net-_U1-Pad47_ Net-_U1-Pad48_ Net-_U1-Pad49_ Net-_U1-Pad50_ 31 30 29 28 27 26 25 24 dac_bridge_8		
+U4  Net-_U1-Pad51_ Net-_U1-Pad52_ Net-_U1-Pad53_ Net-_U1-Pad54_ Net-_U1-Pad55_ Net-_U1-Pad56_ Net-_U1-Pad57_ Net-_U1-Pad58_ 23 22 21 20 19 18 17 16 dac_bridge_8		
+U5  Net-_U1-Pad59_ Net-_U1-Pad60_ Net-_U1-Pad61_ Net-_U1-Pad62_ Net-_U1-Pad63_ Net-_U1-Pad64_ Net-_U1-Pad65_ Net-_U1-Pad66_ 15 14 13 12 11 10 09 08 dac_bridge_8		
+U6  Net-_U1-Pad67_ Net-_U1-Pad68_ Net-_U1-Pad69_ Net-_U1-Pad70_ Net-_U1-Pad71_ Net-_U1-Pad72_ Net-_U1-Pad73_ Net-_U1-Pad74_ 07 06 05 04 03 02 01 00 dac_bridge_8		
+U7  Net-_U1-Pad75_ hit dac_bridge_1		
+U8  31 plot_v1		
+U9  30 plot_v1		
+U10  29 plot_v1		
+U11  28 plot_v1		
+U12  27 plot_v1		
+U13  26 plot_v1		
+U14  25 plot_v1		
+U15  24 plot_v1		
+U16  23 plot_v1		
+U17  22 plot_v1		
+U18  21 plot_v1		
+U19  20 plot_v1		
+U20  19 plot_v1		
+U21  18 plot_v1		
+U22  17 plot_v1		
+U23  16 plot_v1		
+U24  15 plot_v1		
+U25  14 plot_v1		
+U26  13 plot_v1		
+U27  12 plot_v1		
+U28  11 plot_v1		
+U29  10 plot_v1		
+U30  09 plot_v1		
+U31  08 plot_v1		
+U32  07 plot_v1		
+U33  06 plot_v1		
+U34  05 plot_v1		
+U35  04 plot_v1		
+U36  03 plot_v1		
+U37  02 plot_v1		
+U38  01 plot_v1		
+U39  00 plot_v1		
+U40  hit plot_v1		
+
+.end
