@@ -1,0 +1,1685 @@
+EESchema Schematic File Version 2
+LIBS:adc-dac
+LIBS:memory
+LIBS:xilinx
+LIBS:microcontrollers
+LIBS:dsp
+LIBS:microchip
+LIBS:analog_switches
+LIBS:motorola
+LIBS:texas
+LIBS:intel
+LIBS:audio
+LIBS:interface
+LIBS:digital-audio
+LIBS:philips
+LIBS:display
+LIBS:cypress
+LIBS:siliconi
+LIBS:opto
+LIBS:atmel
+LIBS:contrib
+LIBS:power
+LIBS:eSim_Plot
+LIBS:transistors
+LIBS:conn
+LIBS:eSim_User
+LIBS:regul
+LIBS:74xx
+LIBS:cmos4000
+LIBS:eSim_Analog
+LIBS:eSim_Devices
+LIBS:eSim_Digital
+LIBS:eSim_Hybrid
+LIBS:eSim_Miscellaneous
+LIBS:eSim_Power
+LIBS:eSim_Sources
+LIBS:eSim_Subckt
+LIBS:eSim_Nghdl
+LIBS:eSim_Ngveri
+LIBS:eSim_SKY130
+LIBS:eSim_SKY130_Subckts
+EELAYER 25 0
+EELAYER END
+$Descr A4 11693 8268
+encoding utf-8
+Sheet 1 1
+Title ""
+Date ""
+Rev ""
+Comp ""
+Comment1 ""
+Comment2 ""
+Comment3 ""
+Comment4 ""
+$EndDescr
+$Comp
+L matrix_mult_2x2 U1
+U 1 1 6A23B9E6
+P 400 2750
+F 0 "U1" H 3250 4550 60  0000 C CNN
+F 1 "matrix_mult_2x2" H 3250 4750 60  0000 C CNN
+F 2 "" H 3250 4700 60  0000 C CNN
+F 3 "" H 3250 4700 60  0000 C CNN
+	1    400  2750
+	1    0    0    -1  
+$EndComp
+$Comp
+L adc_bridge_1 U2
+U 1 1 6A23BA68
+P 1250 900
+F 0 "U2" H 1250 900 60  0000 C CNN
+F 1 "adc_bridge_1" H 1250 1050 60  0000 C CNN
+F 2 "" H 1250 900 60  0000 C CNN
+F 3 "" H 1250 900 60  0000 C CNN
+	1    1250 900 
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	1800 850  2550 850 
+Wire Wire Line
+	1850 850  1850 7350
+Wire Wire Line
+	1850 7350 2550 7350
+Connection ~ 1850 850 
+Wire Wire Line
+	1850 7250 2550 7250
+Connection ~ 1850 7250
+Wire Wire Line
+	1850 7150 2550 7150
+Connection ~ 1850 7150
+Wire Wire Line
+	2550 7050 1850 7050
+Connection ~ 1850 7050
+Wire Wire Line
+	2550 6950 1850 6950
+Connection ~ 1850 6950
+Wire Wire Line
+	2550 6850 1850 6850
+Connection ~ 1850 6850
+Wire Wire Line
+	2550 6750 1850 6750
+Connection ~ 1850 6750
+Wire Wire Line
+	2550 6650 1850 6650
+Connection ~ 1850 6650
+Wire Wire Line
+	2550 6550 1850 6550
+Connection ~ 1850 6550
+Wire Wire Line
+	2550 6450 1850 6450
+Connection ~ 1850 6450
+Wire Wire Line
+	2550 6350 1850 6350
+Connection ~ 1850 6350
+Wire Wire Line
+	2550 6250 1850 6250
+Connection ~ 1850 6250
+Wire Wire Line
+	2550 6150 1850 6150
+Connection ~ 1850 6150
+Wire Wire Line
+	2550 6050 1850 6050
+Connection ~ 1850 6050
+Wire Wire Line
+	2550 5950 1850 5950
+Connection ~ 1850 5950
+Wire Wire Line
+	2550 5850 1850 5850
+Connection ~ 1850 5850
+Wire Wire Line
+	2550 5750 1850 5750
+Connection ~ 1850 5750
+Wire Wire Line
+	2550 5650 1850 5650
+Connection ~ 1850 5650
+Wire Wire Line
+	2550 5550 1850 5550
+Connection ~ 1850 5550
+Wire Wire Line
+	2550 5450 1850 5450
+Connection ~ 1850 5450
+Wire Wire Line
+	2550 5350 1850 5350
+Connection ~ 1850 5350
+Wire Wire Line
+	2550 5250 1850 5250
+Connection ~ 1850 5250
+Wire Wire Line
+	2550 5150 1850 5150
+Connection ~ 1850 5150
+Wire Wire Line
+	2550 5050 1850 5050
+Connection ~ 1850 5050
+Wire Wire Line
+	2550 4950 1850 4950
+Connection ~ 1850 4950
+Wire Wire Line
+	2550 4850 1850 4850
+Connection ~ 1850 4850
+Wire Wire Line
+	2550 4750 1850 4750
+Connection ~ 1850 4750
+Wire Wire Line
+	2550 4650 1850 4650
+Connection ~ 1850 4650
+Wire Wire Line
+	2550 4550 1850 4550
+Connection ~ 1850 4550
+Wire Wire Line
+	2550 4450 1850 4450
+Connection ~ 1850 4450
+Wire Wire Line
+	2550 4350 1850 4350
+Connection ~ 1850 4350
+Wire Wire Line
+	2550 4250 1850 4250
+Connection ~ 1850 4250
+Wire Wire Line
+	2550 4150 1850 4150
+Connection ~ 1850 4150
+Wire Wire Line
+	2550 4050 1850 4050
+Connection ~ 1850 4050
+Wire Wire Line
+	2550 3950 1850 3950
+Connection ~ 1850 3950
+Wire Wire Line
+	2550 3850 1850 3850
+Connection ~ 1850 3850
+Wire Wire Line
+	2550 3750 1850 3750
+Connection ~ 1850 3750
+Wire Wire Line
+	2550 3650 1850 3650
+Connection ~ 1850 3650
+Wire Wire Line
+	2550 3550 1850 3550
+Connection ~ 1850 3550
+Wire Wire Line
+	2550 3450 1850 3450
+Connection ~ 1850 3450
+Wire Wire Line
+	2550 3350 1850 3350
+Connection ~ 1850 3350
+Wire Wire Line
+	2550 3250 1850 3250
+Connection ~ 1850 3250
+Wire Wire Line
+	2550 3150 1850 3150
+Connection ~ 1850 3150
+Wire Wire Line
+	2550 3050 1850 3050
+Connection ~ 1850 3050
+Wire Wire Line
+	2550 2950 1850 2950
+Connection ~ 1850 2950
+Wire Wire Line
+	2550 2850 1850 2850
+Connection ~ 1850 2850
+Wire Wire Line
+	2550 2750 1850 2750
+Connection ~ 1850 2750
+Wire Wire Line
+	2550 2650 1850 2650
+Connection ~ 1850 2650
+Wire Wire Line
+	2550 2550 1850 2550
+Connection ~ 1850 2550
+Wire Wire Line
+	2550 2450 1850 2450
+Connection ~ 1850 2450
+Wire Wire Line
+	2550 2350 1850 2350
+Connection ~ 1850 2350
+Wire Wire Line
+	2550 2250 1850 2250
+Connection ~ 1850 2250
+Wire Wire Line
+	2550 2150 1850 2150
+Connection ~ 1850 2150
+Wire Wire Line
+	2550 2050 1850 2050
+Connection ~ 1850 2050
+Wire Wire Line
+	2550 1950 1850 1950
+Connection ~ 1850 1950
+Wire Wire Line
+	2550 1850 1850 1850
+Connection ~ 1850 1850
+Wire Wire Line
+	2550 1750 1850 1750
+Connection ~ 1850 1750
+Wire Wire Line
+	2550 1650 1850 1650
+Connection ~ 1850 1650
+Wire Wire Line
+	2550 1550 1850 1550
+Connection ~ 1850 1550
+Wire Wire Line
+	2550 1450 1850 1450
+Connection ~ 1850 1450
+Wire Wire Line
+	2550 1350 1850 1350
+Connection ~ 1850 1350
+Wire Wire Line
+	2550 1250 1850 1250
+Connection ~ 1850 1250
+Wire Wire Line
+	2550 1150 1850 1150
+Connection ~ 1850 1150
+Wire Wire Line
+	2550 1050 1850 1050
+Connection ~ 1850 1050
+$Comp
+L GND #PWR01
+U 1 1 6A23CCA7
+P 2200 950
+F 0 "#PWR01" H 2200 700 50  0001 C CNN
+F 1 "GND" H 2200 800 50  0000 C CNN
+F 2 "" H 2200 950 50  0001 C CNN
+F 3 "" H 2200 950 50  0001 C CNN
+	1    2200 950 
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	2200 950  2550 950 
+$Comp
+L pulse v1
+U 1 1 6A23CEA3
+P 650 1850
+F 0 "v1" H 450 1950 60  0000 C CNN
+F 1 "pulse" H 450 1800 60  0000 C CNN
+F 2 "R1" H 350 1850 60  0000 C CNN
+F 3 "" H 650 1850 60  0000 C CNN
+	1    650  1850
+	1    0    0    -1  
+$EndComp
+$Comp
+L GND #PWR02
+U 1 1 6A23CEBE
+P 650 2500
+F 0 "#PWR02" H 650 2250 50  0001 C CNN
+F 1 "GND" H 650 2350 50  0000 C CNN
+F 2 "" H 650 2500 50  0001 C CNN
+F 3 "" H 650 2500 50  0001 C CNN
+	1    650  2500
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	650  2500 650  2300
+$Comp
+L plot_v1 U11
+U 1 1 6A23D1C1
+P 5300 1000
+F 0 "U11" H 5300 1500 60  0000 C CNN
+F 1 "plot_v1" H 5500 1350 60  0000 C CNN
+F 2 "" H 5300 1000 60  0000 C CNN
+F 3 "" H 5300 1000 60  0000 C CNN
+	1    5300 1000
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	5100 850  5300 850 
+Wire Wire Line
+	5300 850  5300 800 
+$Comp
+L plot_v1 U16
+U 1 1 6A23D292
+P 5750 1100
+F 0 "U16" H 5750 1600 60  0000 C CNN
+F 1 "plot_v1" H 5950 1450 60  0000 C CNN
+F 2 "" H 5750 1100 60  0000 C CNN
+F 3 "" H 5750 1100 60  0000 C CNN
+	1    5750 1100
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	5100 950  5750 950 
+Wire Wire Line
+	5750 950  5750 900 
+$Comp
+L plot_v1 U22
+U 1 1 6A23D358
+P 6300 1250
+F 0 "U22" H 6300 1750 60  0000 C CNN
+F 1 "plot_v1" H 6500 1600 60  0000 C CNN
+F 2 "" H 6300 1250 60  0000 C CNN
+F 3 "" H 6300 1250 60  0000 C CNN
+	1    6300 1250
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	6300 1050 5100 1050
+$Comp
+L plot_v1 U27
+U 1 1 6A23D4B8
+P 6750 1350
+F 0 "U27" H 6750 1850 60  0000 C CNN
+F 1 "plot_v1" H 6950 1700 60  0000 C CNN
+F 2 "" H 6750 1350 60  0000 C CNN
+F 3 "" H 6750 1350 60  0000 C CNN
+	1    6750 1350
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	6750 1150 5100 1150
+$Comp
+L plot_v1 U33
+U 1 1 6A23D5AA
+P 7200 1450
+F 0 "U33" H 7200 1950 60  0000 C CNN
+F 1 "plot_v1" H 7400 1800 60  0000 C CNN
+F 2 "" H 7200 1450 60  0000 C CNN
+F 3 "" H 7200 1450 60  0000 C CNN
+	1    7200 1450
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	7200 1250 5100 1250
+$Comp
+L plot_v1 U38
+U 1 1 6A23D67D
+P 7650 1550
+F 0 "U38" H 7650 2050 60  0000 C CNN
+F 1 "plot_v1" H 7850 1900 60  0000 C CNN
+F 2 "" H 7650 1550 60  0000 C CNN
+F 3 "" H 7650 1550 60  0000 C CNN
+	1    7650 1550
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	7650 1350 5100 1350
+$Comp
+L plot_v1 U43
+U 1 1 6A23D752
+P 8100 1650
+F 0 "U43" H 8100 2150 60  0000 C CNN
+F 1 "plot_v1" H 8300 2000 60  0000 C CNN
+F 2 "" H 8100 1650 60  0000 C CNN
+F 3 "" H 8100 1650 60  0000 C CNN
+	1    8100 1650
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	8100 1450 5100 1450
+$Comp
+L plot_v1 U48
+U 1 1 6A23D821
+P 8550 1750
+F 0 "U48" H 8550 2250 60  0000 C CNN
+F 1 "plot_v1" H 8750 2100 60  0000 C CNN
+F 2 "" H 8550 1750 60  0000 C CNN
+F 3 "" H 8550 1750 60  0000 C CNN
+	1    8550 1750
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	8550 1550 5100 1550
+$Comp
+L plot_v1 U52
+U 1 1 6A23D960
+P 8800 1850
+F 0 "U52" H 8800 2350 60  0000 C CNN
+F 1 "plot_v1" H 9000 2200 60  0000 C CNN
+F 2 "" H 8800 1850 60  0000 C CNN
+F 3 "" H 8800 1850 60  0000 C CNN
+	1    8800 1850
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	8800 1650 5100 1650
+$Comp
+L plot_v1 U54
+U 1 1 6A23DAF5
+P 9000 1950
+F 0 "U54" H 9000 2450 60  0000 C CNN
+F 1 "plot_v1" H 9200 2300 60  0000 C CNN
+F 2 "" H 9000 1950 60  0000 C CNN
+F 3 "" H 9000 1950 60  0000 C CNN
+	1    9000 1950
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	9000 1750 5100 1750
+$Comp
+L plot_v1 U56
+U 1 1 6A23DCDF
+P 9250 2050
+F 0 "U56" H 9250 2550 60  0000 C CNN
+F 1 "plot_v1" H 9450 2400 60  0000 C CNN
+F 2 "" H 9250 2050 60  0000 C CNN
+F 3 "" H 9250 2050 60  0000 C CNN
+	1    9250 2050
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	9250 1850 5100 1850
+$Comp
+L plot_v1 U58
+U 1 1 6A23DDDA
+P 9500 2150
+F 0 "U58" H 9500 2650 60  0000 C CNN
+F 1 "plot_v1" H 9700 2500 60  0000 C CNN
+F 2 "" H 9500 2150 60  0000 C CNN
+F 3 "" H 9500 2150 60  0000 C CNN
+	1    9500 2150
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	9500 1950 5100 1950
+$Comp
+L plot_v1 U60
+U 1 1 6A23DEDB
+P 9700 2250
+F 0 "U60" H 9700 2750 60  0000 C CNN
+F 1 "plot_v1" H 9900 2600 60  0000 C CNN
+F 2 "" H 9700 2250 60  0000 C CNN
+F 3 "" H 9700 2250 60  0000 C CNN
+	1    9700 2250
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	9700 2050 5100 2050
+$Comp
+L plot_v1 U62
+U 1 1 6A23DFE4
+P 9950 2350
+F 0 "U62" H 9950 2850 60  0000 C CNN
+F 1 "plot_v1" H 10150 2700 60  0000 C CNN
+F 2 "" H 9950 2350 60  0000 C CNN
+F 3 "" H 9950 2350 60  0000 C CNN
+	1    9950 2350
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	9950 2150 5100 2150
+$Comp
+L plot_v1 U64
+U 1 1 6A23E0E9
+P 10100 2450
+F 0 "U64" H 10100 2950 60  0000 C CNN
+F 1 "plot_v1" H 10300 2800 60  0000 C CNN
+F 2 "" H 10100 2450 60  0000 C CNN
+F 3 "" H 10100 2450 60  0000 C CNN
+	1    10100 2450
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	10100 2250 5100 2250
+$Comp
+L plot_v1 U66
+U 1 1 6A23E27C
+P 10300 2550
+F 0 "U66" H 10300 3050 60  0000 C CNN
+F 1 "plot_v1" H 10500 2900 60  0000 C CNN
+F 2 "" H 10300 2550 60  0000 C CNN
+F 3 "" H 10300 2550 60  0000 C CNN
+	1    10300 2550
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	10300 2350 5100 2350
+$Comp
+L plot_v1 U68
+U 1 1 6A23E37B
+P 10500 2650
+F 0 "U68" H 10500 3150 60  0000 C CNN
+F 1 "plot_v1" H 10700 3000 60  0000 C CNN
+F 2 "" H 10500 2650 60  0000 C CNN
+F 3 "" H 10500 2650 60  0000 C CNN
+	1    10500 2650
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	10500 2450 5100 2450
+$Comp
+L plot_v1 U70
+U 1 1 6A23EAA4
+P 10750 2750
+F 0 "U70" H 10750 3250 60  0000 C CNN
+F 1 "plot_v1" H 10950 3100 60  0000 C CNN
+F 2 "" H 10750 2750 60  0000 C CNN
+F 3 "" H 10750 2750 60  0000 C CNN
+	1    10750 2750
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	10750 2550 5100 2550
+$Comp
+L plot_v1 U72
+U 1 1 6A23EF2D
+P 10950 2850
+F 0 "U72" H 10950 3350 60  0000 C CNN
+F 1 "plot_v1" H 11150 3200 60  0000 C CNN
+F 2 "" H 10950 2850 60  0000 C CNN
+F 3 "" H 10950 2850 60  0000 C CNN
+	1    10950 2850
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	10950 2650 5100 2650
+$Comp
+L plot_v1 U73
+U 1 1 6A23F2F4
+P 11200 2950
+F 0 "U73" H 11200 3450 60  0000 C CNN
+F 1 "plot_v1" H 11400 3300 60  0000 C CNN
+F 2 "" H 11200 2950 60  0000 C CNN
+F 3 "" H 11200 2950 60  0000 C CNN
+	1    11200 2950
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	11200 2750 5100 2750
+$Comp
+L plot_v1 U74
+U 1 1 6A23F5F1
+P 11400 3050
+F 0 "U74" H 11400 3550 60  0000 C CNN
+F 1 "plot_v1" H 11600 3400 60  0000 C CNN
+F 2 "" H 11400 3050 60  0000 C CNN
+F 3 "" H 11400 3050 60  0000 C CNN
+	1    11400 3050
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	11400 2850 5100 2850
+$Comp
+L plot_v1 U12
+U 1 1 6A23FAA9
+P 5350 3150
+F 0 "U12" H 5350 3650 60  0000 C CNN
+F 1 "plot_v1" H 5550 3500 60  0000 C CNN
+F 2 "" H 5350 3150 60  0000 C CNN
+F 3 "" H 5350 3150 60  0000 C CNN
+	1    5350 3150
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	5350 2950 5100 2950
+$Comp
+L plot_v1 U14
+U 1 1 6A23FC61
+P 5550 3250
+F 0 "U14" H 5550 3750 60  0000 C CNN
+F 1 "plot_v1" H 5750 3600 60  0000 C CNN
+F 2 "" H 5550 3250 60  0000 C CNN
+F 3 "" H 5550 3250 60  0000 C CNN
+	1    5550 3250
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	5550 3050 5100 3050
+$Comp
+L plot_v1 U17
+U 1 1 6A23FD86
+P 5800 3350
+F 0 "U17" H 5800 3850 60  0000 C CNN
+F 1 "plot_v1" H 6000 3700 60  0000 C CNN
+F 2 "" H 5800 3350 60  0000 C CNN
+F 3 "" H 5800 3350 60  0000 C CNN
+	1    5800 3350
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	5800 3150 5100 3150
+$Comp
+L plot_v1 U19
+U 1 1 6A23FF09
+P 6000 3450
+F 0 "U19" H 6000 3950 60  0000 C CNN
+F 1 "plot_v1" H 6200 3800 60  0000 C CNN
+F 2 "" H 6000 3450 60  0000 C CNN
+F 3 "" H 6000 3450 60  0000 C CNN
+	1    6000 3450
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	6000 3250 5100 3250
+$Comp
+L plot_v1 U21
+U 1 1 6A2401EC
+P 6250 3550
+F 0 "U21" H 6250 4050 60  0000 C CNN
+F 1 "plot_v1" H 6450 3900 60  0000 C CNN
+F 2 "" H 6250 3550 60  0000 C CNN
+F 3 "" H 6250 3550 60  0000 C CNN
+	1    6250 3550
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	6250 3350 5100 3350
+$Comp
+L plot_v1 U24
+U 1 1 6A240325
+P 6450 3650
+F 0 "U24" H 6450 4150 60  0000 C CNN
+F 1 "plot_v1" H 6650 4000 60  0000 C CNN
+F 2 "" H 6450 3650 60  0000 C CNN
+F 3 "" H 6450 3650 60  0000 C CNN
+	1    6450 3650
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	6450 3450 5100 3450
+$Comp
+L plot_v1 U26
+U 1 1 6A240452
+P 6700 3750
+F 0 "U26" H 6700 4250 60  0000 C CNN
+F 1 "plot_v1" H 6900 4100 60  0000 C CNN
+F 2 "" H 6700 3750 60  0000 C CNN
+F 3 "" H 6700 3750 60  0000 C CNN
+	1    6700 3750
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	6700 3550 5100 3550
+$Comp
+L plot_v1 U29
+U 1 1 6A240614
+P 6900 3850
+F 0 "U29" H 6900 4350 60  0000 C CNN
+F 1 "plot_v1" H 7100 4200 60  0000 C CNN
+F 2 "" H 6900 3850 60  0000 C CNN
+F 3 "" H 6900 3850 60  0000 C CNN
+	1    6900 3850
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	6900 3650 5100 3650
+$Comp
+L plot_v1 U31
+U 1 1 6A2407EE
+P 7100 3950
+F 0 "U31" H 7100 4450 60  0000 C CNN
+F 1 "plot_v1" H 7300 4300 60  0000 C CNN
+F 2 "" H 7100 3950 60  0000 C CNN
+F 3 "" H 7100 3950 60  0000 C CNN
+	1    7100 3950
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	7100 3750 5100 3750
+$Comp
+L plot_v1 U34
+U 1 1 6A240A66
+P 7300 4050
+F 0 "U34" H 7300 4550 60  0000 C CNN
+F 1 "plot_v1" H 7500 4400 60  0000 C CNN
+F 2 "" H 7300 4050 60  0000 C CNN
+F 3 "" H 7300 4050 60  0000 C CNN
+	1    7300 4050
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	7300 3850 5100 3850
+$Comp
+L plot_v1 U36
+U 1 1 6A240B95
+P 7550 4150
+F 0 "U36" H 7550 4650 60  0000 C CNN
+F 1 "plot_v1" H 7750 4500 60  0000 C CNN
+F 2 "" H 7550 4150 60  0000 C CNN
+F 3 "" H 7550 4150 60  0000 C CNN
+	1    7550 4150
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	7550 3950 5100 3950
+$Comp
+L plot_v1 U40
+U 1 1 6A240D3F
+P 7750 4250
+F 0 "U40" H 7750 4750 60  0000 C CNN
+F 1 "plot_v1" H 7950 4600 60  0000 C CNN
+F 2 "" H 7750 4250 60  0000 C CNN
+F 3 "" H 7750 4250 60  0000 C CNN
+	1    7750 4250
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	7750 4050 5100 4050
+$Comp
+L plot_v1 U42
+U 1 1 6A240E9A
+P 8000 4350
+F 0 "U42" H 8000 4850 60  0000 C CNN
+F 1 "plot_v1" H 8200 4700 60  0000 C CNN
+F 2 "" H 8000 4350 60  0000 C CNN
+F 3 "" H 8000 4350 60  0000 C CNN
+	1    8000 4350
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	8000 4150 5100 4150
+$Comp
+L plot_v1 U45
+U 1 1 6A241334
+P 8300 4450
+F 0 "U45" H 8300 4950 60  0000 C CNN
+F 1 "plot_v1" H 8500 4800 60  0000 C CNN
+F 2 "" H 8300 4450 60  0000 C CNN
+F 3 "" H 8300 4450 60  0000 C CNN
+	1    8300 4450
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	8300 4250 5100 4250
+$Comp
+L plot_v1 U47
+U 1 1 6A24169B
+P 8500 4550
+F 0 "U47" H 8500 5050 60  0000 C CNN
+F 1 "plot_v1" H 8700 4900 60  0000 C CNN
+F 2 "" H 8500 4550 60  0000 C CNN
+F 3 "" H 8500 4550 60  0000 C CNN
+	1    8500 4550
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	8500 4350 5100 4350
+$Comp
+L plot_v1 U50
+U 1 1 6A241899
+P 8700 4650
+F 0 "U50" H 8700 5150 60  0000 C CNN
+F 1 "plot_v1" H 8900 5000 60  0000 C CNN
+F 2 "" H 8700 4650 60  0000 C CNN
+F 3 "" H 8700 4650 60  0000 C CNN
+	1    8700 4650
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	8700 4450 5100 4450
+$Comp
+L plot_v1 U53
+U 1 1 6A241AAB
+P 8900 4750
+F 0 "U53" H 8900 5250 60  0000 C CNN
+F 1 "plot_v1" H 9100 5100 60  0000 C CNN
+F 2 "" H 8900 4750 60  0000 C CNN
+F 3 "" H 8900 4750 60  0000 C CNN
+	1    8900 4750
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	8900 4550 5100 4550
+$Comp
+L plot_v1 U55
+U 1 1 6A241CAF
+P 9150 4850
+F 0 "U55" H 9150 5350 60  0000 C CNN
+F 1 "plot_v1" H 9350 5200 60  0000 C CNN
+F 2 "" H 9150 4850 60  0000 C CNN
+F 3 "" H 9150 4850 60  0000 C CNN
+	1    9150 4850
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	9150 4650 5100 4650
+$Comp
+L plot_v1 U57
+U 1 1 6A241E14
+P 9400 4950
+F 0 "U57" H 9400 5450 60  0000 C CNN
+F 1 "plot_v1" H 9600 5300 60  0000 C CNN
+F 2 "" H 9400 4950 60  0000 C CNN
+F 3 "" H 9400 4950 60  0000 C CNN
+	1    9400 4950
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	9400 4750 5100 4750
+$Comp
+L plot_v1 U59
+U 1 1 6A241F6F
+P 9600 5050
+F 0 "U59" H 9600 5550 60  0000 C CNN
+F 1 "plot_v1" H 9800 5400 60  0000 C CNN
+F 2 "" H 9600 5050 60  0000 C CNN
+F 3 "" H 9600 5050 60  0000 C CNN
+	1    9600 5050
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	9600 4850 5100 4850
+$Comp
+L plot_v1 U61
+U 1 1 6A2420CE
+P 9850 5150
+F 0 "U61" H 9850 5650 60  0000 C CNN
+F 1 "plot_v1" H 10050 5500 60  0000 C CNN
+F 2 "" H 9850 5150 60  0000 C CNN
+F 3 "" H 9850 5150 60  0000 C CNN
+	1    9850 5150
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	9850 4950 5100 4950
+$Comp
+L plot_v1 U63
+U 1 1 6A242247
+P 10000 5250
+F 0 "U63" H 10000 5750 60  0000 C CNN
+F 1 "plot_v1" H 10200 5600 60  0000 C CNN
+F 2 "" H 10000 5250 60  0000 C CNN
+F 3 "" H 10000 5250 60  0000 C CNN
+	1    10000 5250
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	10000 5050 5100 5050
+$Comp
+L plot_v1 U65
+U 1 1 6A2424EC
+P 10250 5350
+F 0 "U65" H 10250 5850 60  0000 C CNN
+F 1 "plot_v1" H 10450 5700 60  0000 C CNN
+F 2 "" H 10250 5350 60  0000 C CNN
+F 3 "" H 10250 5350 60  0000 C CNN
+	1    10250 5350
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	10250 5150 5100 5150
+$Comp
+L dac_bridge_8 U3
+U 1 1 6A243C8E
+P 4550 900
+F 0 "U3" H 4550 900 60  0000 C CNN
+F 1 "dac_bridge_8" H 4550 1050 60  0000 C CNN
+F 2 "" H 4550 900 60  0000 C CNN
+F 3 "" H 4550 900 60  0000 C CNN
+	1    4550 900 
+	1    0    0    -1  
+$EndComp
+$Comp
+L dac_bridge_8 U4
+U 1 1 6A243E2F
+P 4550 1700
+F 0 "U4" H 4550 1700 60  0000 C CNN
+F 1 "dac_bridge_8" H 4550 1850 60  0000 C CNN
+F 2 "" H 4550 1700 60  0000 C CNN
+F 3 "" H 4550 1700 60  0000 C CNN
+	1    4550 1700
+	1    0    0    -1  
+$EndComp
+$Comp
+L dac_bridge_8 U5
+U 1 1 6A243EC0
+P 4550 2500
+F 0 "U5" H 4550 2500 60  0000 C CNN
+F 1 "dac_bridge_8" H 4550 2650 60  0000 C CNN
+F 2 "" H 4550 2500 60  0000 C CNN
+F 3 "" H 4550 2500 60  0000 C CNN
+	1    4550 2500
+	1    0    0    -1  
+$EndComp
+$Comp
+L dac_bridge_8 U6
+U 1 1 6A243F51
+P 4550 3300
+F 0 "U6" H 4550 3300 60  0000 C CNN
+F 1 "dac_bridge_8" H 4550 3450 60  0000 C CNN
+F 2 "" H 4550 3300 60  0000 C CNN
+F 3 "" H 4550 3300 60  0000 C CNN
+	1    4550 3300
+	1    0    0    -1  
+$EndComp
+$Comp
+L dac_bridge_8 U7
+U 1 1 6A244155
+P 4550 4100
+F 0 "U7" H 4550 4100 60  0000 C CNN
+F 1 "dac_bridge_8" H 4550 4250 60  0000 C CNN
+F 2 "" H 4550 4100 60  0000 C CNN
+F 3 "" H 4550 4100 60  0000 C CNN
+	1    4550 4100
+	1    0    0    -1  
+$EndComp
+$Comp
+L dac_bridge_8 U8
+U 1 1 6A2441E0
+P 4550 4900
+F 0 "U8" H 4550 4900 60  0000 C CNN
+F 1 "dac_bridge_8" H 4550 5050 60  0000 C CNN
+F 2 "" H 4550 4900 60  0000 C CNN
+F 3 "" H 4550 4900 60  0000 C CNN
+	1    4550 4900
+	1    0    0    -1  
+$EndComp
+$Comp
+L dac_bridge_8 U9
+U 1 1 6A24426D
+P 4550 5700
+F 0 "U9" H 4550 5700 60  0000 C CNN
+F 1 "dac_bridge_8" H 4550 5850 60  0000 C CNN
+F 2 "" H 4550 5700 60  0000 C CNN
+F 3 "" H 4550 5700 60  0000 C CNN
+	1    4550 5700
+	1    0    0    -1  
+$EndComp
+$Comp
+L dac_bridge_8 U10
+U 1 1 6A244412
+P 4550 6500
+F 0 "U10" H 4550 6500 60  0000 C CNN
+F 1 "dac_bridge_8" H 4550 6650 60  0000 C CNN
+F 2 "" H 4550 6500 60  0000 C CNN
+F 3 "" H 4550 6500 60  0000 C CNN
+	1    4550 6500
+	1    0    0    -1  
+$EndComp
+$Comp
+L plot_v1 U67
+U 1 1 6A2469E5
+P 10450 5450
+F 0 "U67" H 10450 5950 60  0000 C CNN
+F 1 "plot_v1" H 10650 5800 60  0000 C CNN
+F 2 "" H 10450 5450 60  0000 C CNN
+F 3 "" H 10450 5450 60  0000 C CNN
+	1    10450 5450
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	10450 5250 5100 5250
+$Comp
+L plot_v1 U69
+U 1 1 6A246D7A
+P 10650 5550
+F 0 "U69" H 10650 6050 60  0000 C CNN
+F 1 "plot_v1" H 10850 5900 60  0000 C CNN
+F 2 "" H 10650 5550 60  0000 C CNN
+F 3 "" H 10650 5550 60  0000 C CNN
+	1    10650 5550
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	10650 5350 5100 5350
+$Comp
+L plot_v1 U71
+U 1 1 6A2475F4
+P 10850 5650
+F 0 "U71" H 10850 6150 60  0000 C CNN
+F 1 "plot_v1" H 11050 6000 60  0000 C CNN
+F 2 "" H 10850 5650 60  0000 C CNN
+F 3 "" H 10850 5650 60  0000 C CNN
+	1    10850 5650
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	10850 5450 5100 5450
+Wire Wire Line
+	650  1400 650  850 
+$Comp
+L plot_v1 U13
+U 1 1 6A249904
+P 5500 5750
+F 0 "U13" H 5500 6250 60  0000 C CNN
+F 1 "plot_v1" H 5700 6100 60  0000 C CNN
+F 2 "" H 5500 5750 60  0000 C CNN
+F 3 "" H 5500 5750 60  0000 C CNN
+	1    5500 5750
+	1    0    0    -1  
+$EndComp
+$Comp
+L plot_v1 U15
+U 1 1 6A249999
+P 5700 5850
+F 0 "U15" H 5700 6350 60  0000 C CNN
+F 1 "plot_v1" H 5900 6200 60  0000 C CNN
+F 2 "" H 5700 5850 60  0000 C CNN
+F 3 "" H 5700 5850 60  0000 C CNN
+	1    5700 5850
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	5500 5550 5100 5550
+Wire Wire Line
+	5700 5650 5100 5650
+$Comp
+L plot_v1 U18
+U 1 1 6A249C25
+P 5900 5950
+F 0 "U18" H 5900 6450 60  0000 C CNN
+F 1 "plot_v1" H 6100 6300 60  0000 C CNN
+F 2 "" H 5900 5950 60  0000 C CNN
+F 3 "" H 5900 5950 60  0000 C CNN
+	1    5900 5950
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	5900 5750 5100 5750
+$Comp
+L plot_v1 U20
+U 1 1 6A249DBB
+P 6150 6050
+F 0 "U20" H 6150 6550 60  0000 C CNN
+F 1 "plot_v1" H 6350 6400 60  0000 C CNN
+F 2 "" H 6150 6050 60  0000 C CNN
+F 3 "" H 6150 6050 60  0000 C CNN
+	1    6150 6050
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	6150 5850 5100 5850
+$Comp
+L plot_v1 U23
+U 1 1 6A249F59
+P 6350 6150
+F 0 "U23" H 6350 6650 60  0000 C CNN
+F 1 "plot_v1" H 6550 6500 60  0000 C CNN
+F 2 "" H 6350 6150 60  0000 C CNN
+F 3 "" H 6350 6150 60  0000 C CNN
+	1    6350 6150
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	6350 5950 5100 5950
+$Comp
+L plot_v1 U25
+U 1 1 6A24A245
+P 6550 6250
+F 0 "U25" H 6550 6750 60  0000 C CNN
+F 1 "plot_v1" H 6750 6600 60  0000 C CNN
+F 2 "" H 6550 6250 60  0000 C CNN
+F 3 "" H 6550 6250 60  0000 C CNN
+	1    6550 6250
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	6550 6050 5100 6050
+$Comp
+L plot_v1 U28
+U 1 1 6A24A3ED
+P 6800 6350
+F 0 "U28" H 6800 6850 60  0000 C CNN
+F 1 "plot_v1" H 7000 6700 60  0000 C CNN
+F 2 "" H 6800 6350 60  0000 C CNN
+F 3 "" H 6800 6350 60  0000 C CNN
+	1    6800 6350
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	6800 6150 5100 6150
+$Comp
+L plot_v1 U30
+U 1 1 6A24A591
+P 6950 6450
+F 0 "U30" H 6950 6950 60  0000 C CNN
+F 1 "plot_v1" H 7150 6800 60  0000 C CNN
+F 2 "" H 6950 6450 60  0000 C CNN
+F 3 "" H 6950 6450 60  0000 C CNN
+	1    6950 6450
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	6950 6250 5100 6250
+$Comp
+L plot_v1 U32
+U 1 1 6A24A86C
+P 7150 6550
+F 0 "U32" H 7150 7050 60  0000 C CNN
+F 1 "plot_v1" H 7350 6900 60  0000 C CNN
+F 2 "" H 7150 6550 60  0000 C CNN
+F 3 "" H 7150 6550 60  0000 C CNN
+	1    7150 6550
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	7150 6350 5100 6350
+$Comp
+L plot_v1 U35
+U 1 1 6A24AA1E
+P 7350 6650
+F 0 "U35" H 7350 7150 60  0000 C CNN
+F 1 "plot_v1" H 7550 7000 60  0000 C CNN
+F 2 "" H 7350 6650 60  0000 C CNN
+F 3 "" H 7350 6650 60  0000 C CNN
+	1    7350 6650
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	7350 6450 5100 6450
+$Comp
+L plot_v1 U37
+U 1 1 6A24ABDE
+P 7550 6750
+F 0 "U37" H 7550 7250 60  0000 C CNN
+F 1 "plot_v1" H 7750 7100 60  0000 C CNN
+F 2 "" H 7550 6750 60  0000 C CNN
+F 3 "" H 7550 6750 60  0000 C CNN
+	1    7550 6750
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	7550 6550 5100 6550
+$Comp
+L plot_v1 U39
+U 1 1 6A24AEE9
+P 7650 6850
+F 0 "U39" H 7650 7350 60  0000 C CNN
+F 1 "plot_v1" H 7850 7200 60  0000 C CNN
+F 2 "" H 7650 6850 60  0000 C CNN
+F 3 "" H 7650 6850 60  0000 C CNN
+	1    7650 6850
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	7650 6650 5100 6650
+$Comp
+L plot_v1 U41
+U 1 1 6A24B0BB
+P 7850 6950
+F 0 "U41" H 7850 7450 60  0000 C CNN
+F 1 "plot_v1" H 8050 7300 60  0000 C CNN
+F 2 "" H 7850 6950 60  0000 C CNN
+F 3 "" H 7850 6950 60  0000 C CNN
+	1    7850 6950
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	7850 6750 5100 6750
+$Comp
+L plot_v1 U44
+U 1 1 6A24B281
+P 8100 7050
+F 0 "U44" H 8100 7550 60  0000 C CNN
+F 1 "plot_v1" H 8300 7400 60  0000 C CNN
+F 2 "" H 8100 7050 60  0000 C CNN
+F 3 "" H 8100 7050 60  0000 C CNN
+	1    8100 7050
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	8100 6850 5100 6850
+$Comp
+L plot_v1 U46
+U 1 1 6A24B580
+P 8350 7150
+F 0 "U46" H 8350 7650 60  0000 C CNN
+F 1 "plot_v1" H 8550 7500 60  0000 C CNN
+F 2 "" H 8350 7150 60  0000 C CNN
+F 3 "" H 8350 7150 60  0000 C CNN
+	1    8350 7150
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	8350 6950 5100 6950
+$Comp
+L plot_v1 U49
+U 1 1 6A24B750
+P 8550 7250
+F 0 "U49" H 8550 7750 60  0000 C CNN
+F 1 "plot_v1" H 8750 7600 60  0000 C CNN
+F 2 "" H 8550 7250 60  0000 C CNN
+F 3 "" H 8550 7250 60  0000 C CNN
+	1    8550 7250
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	8550 7050 5100 7050
+$Comp
+L plot_v1 U51
+U 1 1 6A24B91E
+P 8750 7400
+F 0 "U51" H 8750 7900 60  0000 C CNN
+F 1 "plot_v1" H 8950 7750 60  0000 C CNN
+F 2 "" H 8750 7400 60  0000 C CNN
+F 3 "" H 8750 7400 60  0000 C CNN
+	1    8750 7400
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	8750 7200 5100 7200
+Wire Wire Line
+	5100 7200 5100 7150
+Text GLabel 5200 650  0    60   Input ~ 0
+c0015
+Wire Wire Line
+	5200 650  5200 850 
+Connection ~ 5200 850 
+Text GLabel 5550 900  0    60   Input ~ 0
+c0014
+Wire Wire Line
+	5550 900  5700 900 
+Wire Wire Line
+	5700 900  5700 950 
+Connection ~ 5700 950 
+Text GLabel 5550 1000 0    60   Input ~ 0
+c0013
+Wire Wire Line
+	5550 1000 5650 1000
+Wire Wire Line
+	5650 1000 5650 1050
+Connection ~ 5650 1050
+Text GLabel 5550 1100 0    60   Input ~ 0
+c0012
+Wire Wire Line
+	5550 1100 5650 1100
+Wire Wire Line
+	5650 1100 5650 1150
+Connection ~ 5650 1150
+Text GLabel 5650 1200 0    60   Input ~ 0
+c0011
+Wire Wire Line
+	5650 1200 5850 1200
+Wire Wire Line
+	5850 1200 5850 1250
+Connection ~ 5850 1250
+Text GLabel 5650 1300 0    60   Input ~ 0
+c0010
+Wire Wire Line
+	5650 1300 5700 1300
+Wire Wire Line
+	5700 1300 5700 1350
+Connection ~ 5700 1350
+Text GLabel 5600 1400 0    60   Input ~ 0
+c009
+Wire Wire Line
+	5600 1400 5650 1400
+Wire Wire Line
+	5650 1400 5650 1450
+Connection ~ 5650 1450
+Text GLabel 5550 1500 0    60   Input ~ 0
+c008
+Wire Wire Line
+	5550 1500 5650 1500
+Wire Wire Line
+	5650 1500 5650 1550
+Connection ~ 5650 1550
+Text GLabel 5500 1600 0    60   Input ~ 0
+c007
+Wire Wire Line
+	5500 1600 5650 1600
+Wire Wire Line
+	5650 1600 5650 1650
+Connection ~ 5650 1650
+Text GLabel 5350 1700 0    60   Input ~ 0
+c006
+Wire Wire Line
+	5350 1700 5500 1700
+Wire Wire Line
+	5500 1700 5500 1750
+Connection ~ 5500 1750
+Text GLabel 5450 1800 0    60   Input ~ 0
+c005
+Wire Wire Line
+	5450 1800 5550 1800
+Wire Wire Line
+	5550 1800 5550 1850
+Connection ~ 5550 1850
+Text GLabel 5450 1900 0    60   Input ~ 0
+c004
+Wire Wire Line
+	5450 1900 5550 1900
+Wire Wire Line
+	5550 1900 5550 1950
+Connection ~ 5550 1950
+Text GLabel 5450 2000 0    60   Input ~ 0
+c003
+Wire Wire Line
+	5450 2000 5550 2000
+Wire Wire Line
+	5550 2000 5550 2050
+Connection ~ 5550 2050
+Text GLabel 5450 2100 0    60   Input ~ 0
+c002
+Wire Wire Line
+	5450 2100 5650 2100
+Wire Wire Line
+	5650 2100 5650 2150
+Connection ~ 5650 2150
+Text GLabel 5550 2200 0    60   Input ~ 0
+c001
+Wire Wire Line
+	5550 2200 5650 2200
+Wire Wire Line
+	5650 2200 5650 2250
+Connection ~ 5650 2250
+Text GLabel 5550 2300 0    60   Input ~ 0
+c000
+Wire Wire Line
+	5550 2300 5600 2300
+Wire Wire Line
+	5600 2300 5600 2350
+Connection ~ 5600 2350
+Text GLabel 5500 2400 0    60   Input ~ 0
+c0115
+Wire Wire Line
+	5500 2400 5600 2400
+Wire Wire Line
+	5600 2400 5600 2450
+Connection ~ 5600 2450
+Text GLabel 5900 2500 0    60   Input ~ 0
+c0114
+Wire Wire Line
+	5900 2500 5950 2500
+Wire Wire Line
+	5950 2500 5950 2550
+Connection ~ 5950 2550
+Text GLabel 6300 2600 0    60   Input ~ 0
+c0113
+Wire Wire Line
+	6300 2600 6400 2600
+Wire Wire Line
+	6400 2600 6400 2650
+Connection ~ 6400 2650
+Text GLabel 6850 2700 0    60   Input ~ 0
+c0112
+Wire Wire Line
+	6850 2700 6900 2700
+Wire Wire Line
+	6900 2700 6900 2750
+Connection ~ 6900 2750
+Text GLabel 7350 2800 0    60   Input ~ 0
+c0111
+Wire Wire Line
+	7350 2800 7450 2800
+Wire Wire Line
+	7450 2800 7450 2850
+Connection ~ 7450 2850
+Text GLabel 5200 2900 0    60   Input ~ 0
+c0110
+Wire Wire Line
+	5200 2900 5250 2900
+Wire Wire Line
+	5250 2900 5250 2950
+Connection ~ 5250 2950
+Text GLabel 5400 3000 0    60   Input ~ 0
+c019
+Wire Wire Line
+	5400 3000 5450 3000
+Wire Wire Line
+	5450 3000 5450 3050
+Connection ~ 5450 3050
+Text GLabel 5600 3100 0    60   Input ~ 0
+c018
+Wire Wire Line
+	5600 3100 5700 3100
+Wire Wire Line
+	5700 3100 5700 3150
+Connection ~ 5700 3150
+Text GLabel 5850 3200 0    60   Input ~ 0
+c017
+Wire Wire Line
+	5850 3200 5900 3200
+Wire Wire Line
+	5900 3200 5900 3250
+Connection ~ 5900 3250
+Text GLabel 5400 3300 0    60   Input ~ 0
+c016
+Wire Wire Line
+	5400 3300 5450 3300
+Wire Wire Line
+	5450 3300 5450 3350
+Connection ~ 5450 3350
+Text GLabel 5800 3400 0    60   Input ~ 0
+c015
+Wire Wire Line
+	5800 3400 5900 3400
+Wire Wire Line
+	5900 3400 5900 3450
+Connection ~ 5900 3450
+Text GLabel 6250 3500 0    60   Input ~ 0
+c014
+Wire Wire Line
+	6250 3500 6300 3500
+Wire Wire Line
+	6300 3500 6300 3550
+Connection ~ 6300 3550
+Text GLabel 6700 3600 0    60   Input ~ 0
+c013
+Wire Wire Line
+	6700 3600 6800 3600
+Wire Wire Line
+	6800 3600 6800 3650
+Connection ~ 6800 3650
+Text GLabel 5400 3700 0    60   Input ~ 0
+c012
+Wire Wire Line
+	5400 3700 5450 3700
+Wire Wire Line
+	5450 3700 5450 3750
+Connection ~ 5450 3750
+Text GLabel 5800 3800 0    60   Input ~ 0
+c011
+Wire Wire Line
+	5800 3800 5850 3800
+Wire Wire Line
+	5850 3800 5850 3850
+Connection ~ 5850 3850
+Text GLabel 6200 3900 0    60   Input ~ 0
+c010
+Wire Wire Line
+	6200 3900 6300 3900
+Wire Wire Line
+	6300 3900 6300 3950
+Connection ~ 6300 3950
+Text GLabel 6750 4000 0    60   Input ~ 0
+c1015
+Wire Wire Line
+	6750 4000 6800 4000
+Wire Wire Line
+	6800 4000 6800 4050
+Connection ~ 6800 4050
+Text GLabel 7200 4100 0    60   Input ~ 0
+c1014
+Wire Wire Line
+	7200 4100 7300 4100
+Wire Wire Line
+	7300 4100 7300 4150
+Connection ~ 7300 4150
+Text GLabel 7700 4200 0    60   Input ~ 0
+c1013
+Wire Wire Line
+	7700 4200 7800 4200
+Wire Wire Line
+	7800 4200 7800 4250
+Connection ~ 7800 4250
+Text GLabel 8150 4300 0    60   Input ~ 0
+c1012
+Wire Wire Line
+	8150 4300 8300 4300
+Wire Wire Line
+	8300 4300 8300 4350
+Connection ~ 8300 4350
+Text GLabel 8450 4400 0    60   Input ~ 0
+c1011
+Wire Wire Line
+	8450 4400 8550 4400
+Wire Wire Line
+	8550 4400 8550 4450
+Connection ~ 8550 4450
+Text GLabel 5500 4500 0    60   Input ~ 0
+c1010
+Wire Wire Line
+	5500 4500 5600 4500
+Wire Wire Line
+	5600 4500 5600 4550
+Connection ~ 5600 4550
+Text GLabel 5950 4600 0    60   Input ~ 0
+c109
+Wire Wire Line
+	5950 4600 6100 4600
+Wire Wire Line
+	6100 4600 6100 4650
+Connection ~ 6100 4650
+Text GLabel 6500 4700 0    60   Input ~ 0
+c108
+Wire Wire Line
+	6500 4700 6600 4700
+Wire Wire Line
+	6600 4700 6600 4750
+Connection ~ 6600 4750
+Text GLabel 6900 4800 0    60   Input ~ 0
+c107
+Wire Wire Line
+	6900 4800 7050 4800
+Wire Wire Line
+	7050 4800 7050 4850
+Connection ~ 7050 4850
+Text GLabel 7400 4900 0    60   Input ~ 0
+c106
+Wire Wire Line
+	7400 4900 7550 4900
+Wire Wire Line
+	7550 4900 7550 4950
+Connection ~ 7550 4950
+Text GLabel 7850 5000 0    60   Input ~ 0
+c105
+Wire Wire Line
+	7850 5000 7950 5000
+Wire Wire Line
+	7950 5000 7950 5050
+Connection ~ 7950 5050
+Text GLabel 8300 5100 0    60   Input ~ 0
+c104
+Wire Wire Line
+	8300 5100 8450 5100
+Wire Wire Line
+	8450 5100 8450 5150
+Connection ~ 8450 5150
+Text GLabel 8800 5200 0    60   Input ~ 0
+c103
+Wire Wire Line
+	8800 5200 8900 5200
+Wire Wire Line
+	8900 5200 8900 5250
+Connection ~ 8900 5250
+Text GLabel 9350 5300 0    60   Input ~ 0
+c102
+Wire Wire Line
+	9350 5300 9500 5300
+Wire Wire Line
+	9500 5300 9500 5350
+Connection ~ 9500 5350
+Text GLabel 9950 5400 0    60   Input ~ 0
+c101
+Wire Wire Line
+	9950 5400 10050 5400
+Wire Wire Line
+	10050 5400 10050 5450
+Connection ~ 10050 5450
+Text GLabel 5300 5500 0    60   Input ~ 0
+c100
+Wire Wire Line
+	5300 5500 5400 5500
+Wire Wire Line
+	5400 5500 5400 5550
+Connection ~ 5400 5550
+Text GLabel 5450 5600 0    60   Input ~ 0
+c1115
+Wire Wire Line
+	5450 5600 5550 5600
+Wire Wire Line
+	5550 5600 5550 5650
+Connection ~ 5550 5650
+Text GLabel 5700 5700 0    60   Input ~ 0
+c1114
+Wire Wire Line
+	5700 5700 5800 5700
+Wire Wire Line
+	5800 5700 5800 5750
+Connection ~ 5800 5750
+Text GLabel 5950 5800 0    60   Input ~ 0
+c1113
+Wire Wire Line
+	5950 5800 6100 5800
+Wire Wire Line
+	6100 5800 6100 5850
+Connection ~ 6100 5850
+Text GLabel 6150 5900 0    60   Input ~ 0
+c1112
+Wire Wire Line
+	6150 5900 6250 5900
+Wire Wire Line
+	6250 5900 6250 5950
+Connection ~ 6250 5950
+Text GLabel 6150 6000 0    60   Input ~ 0
+c1111
+Wire Wire Line
+	6150 6000 6300 6000
+Wire Wire Line
+	6300 6000 6300 6050
+Connection ~ 6300 6050
+Text GLabel 6400 6100 0    60   Input ~ 0
+c1110
+Wire Wire Line
+	6400 6100 6500 6100
+Wire Wire Line
+	6500 6100 6500 6150
+Connection ~ 6500 6150
+Text GLabel 6300 6200 0    60   Input ~ 0
+c119
+Wire Wire Line
+	6300 6200 6450 6200
+Wire Wire Line
+	6450 6200 6450 6250
+Connection ~ 6450 6250
+Text GLabel 5400 6300 0    60   Input ~ 0
+c118
+Wire Wire Line
+	5400 6300 5500 6300
+Wire Wire Line
+	5500 6300 5500 6350
+Connection ~ 5500 6350
+Text GLabel 5850 6400 0    60   Input ~ 0
+c117
+Wire Wire Line
+	5950 6400 5950 6450
+Connection ~ 5950 6450
+Text GLabel 6300 6500 0    60   Input ~ 0
+c116
+Wire Wire Line
+	6300 6500 6450 6500
+Wire Wire Line
+	6450 6500 6450 6550
+Connection ~ 6450 6550
+Wire Wire Line
+	5950 6400 5850 6400
+Text GLabel 6800 6600 0    60   Input ~ 0
+c115
+Wire Wire Line
+	6800 6600 6950 6600
+Wire Wire Line
+	6950 6600 6950 6650
+Connection ~ 6950 6650
+Text GLabel 7300 6700 0    60   Input ~ 0
+c114
+Wire Wire Line
+	7300 6700 7500 6700
+Wire Wire Line
+	7500 6700 7500 6750
+Connection ~ 7500 6750
+Text GLabel 7850 6800 0    60   Input ~ 0
+c113
+Wire Wire Line
+	7850 6800 8000 6800
+Wire Wire Line
+	8000 6800 8000 6850
+Connection ~ 8000 6850
+Text GLabel 5550 6900 0    60   Input ~ 0
+c112
+Wire Wire Line
+	5550 6900 5700 6900
+Wire Wire Line
+	5700 6900 5700 6950
+Connection ~ 5700 6950
+Text GLabel 6050 7000 0    60   Input ~ 0
+c111
+Wire Wire Line
+	6050 7000 6250 7000
+Wire Wire Line
+	6250 7000 6250 7050
+Connection ~ 6250 7050
+Text GLabel 6200 7150 0    60   Input ~ 0
+c110
+Wire Wire Line
+	6200 7150 6500 7150
+Wire Wire Line
+	6500 7150 6500 7200
+Connection ~ 6500 7200
+$EndSCHEMATC
