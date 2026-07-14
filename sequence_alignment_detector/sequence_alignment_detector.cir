@@ -1,0 +1,16 @@
+* C:\Users\mdirf\OneDrive\Desktop\copy\eSim-Workspace\sequence_alignment_detector\sequence_alignment_detector.cir
+
+* EESchema Netlist Version 1.1 (Spice format) creation date: 06/27/26 13:51:11
+
+* To exclude a component from the Spice Netlist add [Spice_Netlist_Enabled] user FIELD set to: N
+* To reorder the component spice node sequence add [Spice_Node_Sequence] user FIELD and define sequence: 2,1,0
+
+* Sheet Name: /
+U3  Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U3-Pad17_ sequence_alignment_detector		
+v1  in GND pulse		
+U2  in Net-_U2-Pad2_ adc_bridge_1		
+U4  Net-_U3-Pad17_ match dac_bridge_1		
+U5  match plot_v1		
+U1  in plot_v1		
+
+.end
