@@ -1,0 +1,16 @@
+* C:\Users\mdirf\OneDrive\Desktop\copy\eSim-Workspace\top_lockstep\top_lockstep.cir
+
+* EESchema Netlist Version 1.1 (Spice format) creation date: 06/27/26 15:00:21
+
+* To exclude a component from the Spice Netlist add [Spice_Netlist_Enabled] user FIELD set to: N
+* To reorder the component spice node sequence add [Spice_Node_Sequence] user FIELD and define sequence: 2,1,0
+
+* Sheet Name: /
+U2  Net-_U2-Pad1_ GND Net-_U2-Pad1_ Net-_U2-Pad1_ Net-_U2-Pad1_ Net-_U2-Pad1_ Net-_U2-Pad1_ Net-_U2-Pad1_ Net-_U2-Pad1_ Net-_U2-Pad1_ Net-_U2-Pad1_ Net-_U2-Pad12_ top_lockstep		
+U3  in Net-_U2-Pad1_ adc_bridge_1		
+v1  in GND pulse		
+U4  Net-_U2-Pad12_ mismatch dac_bridge_1		
+U5  mismatch plot_v1		
+U1  in plot_v1		
+
+.end
