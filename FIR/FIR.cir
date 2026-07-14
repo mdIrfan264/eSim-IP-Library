@@ -1,0 +1,32 @@
+* C:\Users\mdirf\OneDrive\Desktop\copy\eSim-Workspace\FIR\FIR.cir
+
+* EESchema Netlist Version 1.1 (Spice format) creation date: 06/06/26 11:02:19
+
+* To exclude a component from the Spice Netlist add [Spice_Netlist_Enabled] user FIELD set to: N
+* To reorder the component spice node sequence add [Spice_Node_Sequence] user FIELD and define sequence: 2,1,0
+
+* Sheet Name: /
+U1  Net-_U1-Pad1_ GND Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad1_ Net-_U1-Pad11_ Net-_U1-Pad12_ Net-_U1-Pad13_ Net-_U1-Pad14_ Net-_U1-Pad15_ Net-_U1-Pad16_ Net-_U1-Pad17_ Net-_U1-Pad18_ Net-_U1-Pad19_ Net-_U1-Pad20_ Net-_U1-Pad21_ Net-_U1-Pad22_ Net-_U1-Pad23_ Net-_U1-Pad24_ Net-_U1-Pad25_ Net-_U1-Pad26_ fir_8tap		
+v1  in GND pulse		
+U2  in Net-_U1-Pad1_ adc_bridge_1		
+U4  Net-_U1-Pad11_ Net-_U1-Pad12_ Net-_U1-Pad13_ Net-_U1-Pad14_ Net-_U1-Pad15_ Net-_U1-Pad16_ Net-_U1-Pad17_ Net-_U1-Pad18_ y15 y14 y13 y12 y11 y10 y9 y8 dac_bridge_8		
+U3  Net-_U1-Pad19_ Net-_U1-Pad20_ Net-_U1-Pad21_ Net-_U1-Pad22_ Net-_U1-Pad23_ Net-_U1-Pad24_ Net-_U1-Pad25_ Net-_U1-Pad26_ y7 y6 y5 y4 y3 y2 y1 y0 dac_bridge_8		
+U5  y15 plot_v1		
+U6  y14 plot_v1		
+U8  y13 plot_v1		
+U10  y12 plot_v1		
+U12  y11 plot_v1		
+U14  y10 plot_v1		
+U16  y9 plot_v1		
+U18  y8 plot_v1		
+U7  y7 plot_v1		
+U9  y6 plot_v1		
+U11  y5 plot_v1		
+U13  y4 plot_v1		
+U15  y3 plot_v1		
+U17  y2 plot_v1		
+U19  y1 plot_v1		
+U20  y0 plot_v1		
+U21  in plot_v1		
+
+.end
