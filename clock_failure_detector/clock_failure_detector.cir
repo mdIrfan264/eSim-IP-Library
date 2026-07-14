@@ -1,0 +1,16 @@
+* C:\Users\mdirf\OneDrive\Desktop\copy\eSim-Workspace\clock_failure_detector\clock_failure_detector.cir
+
+* EESchema Netlist Version 1.1 (Spice format) creation date: 06/27/26 12:07:16
+
+* To exclude a component from the Spice Netlist add [Spice_Netlist_Enabled] user FIELD set to: N
+* To reorder the component spice node sequence add [Spice_Node_Sequence] user FIELD and define sequence: 2,1,0
+
+* Sheet Name: /
+U1  Net-_U1-Pad1_ Net-_U1-Pad1_ GND Net-_U1-Pad4_ clock_failure_detector		
+v1  in GND pulse		
+U3  in Net-_U1-Pad1_ adc_bridge_1		
+U4  Net-_U1-Pad4_ clock_fail dac_bridge_1		
+U5  clock_fail plot_v1		
+U2  in plot_v1		
+
+.end
