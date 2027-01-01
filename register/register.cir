@@ -1,0 +1,78 @@
+.title KiCad schematic
+U2 clk Net-_U2-Pad2_ adc_bridge_1
+U1 clk plot_v1
+v1 clk GND pulse
+U48 rd128 plot_v1
+U37 rd129 plot_v1
+U26 rd130 plot_v1
+U15 rd131 plot_v1
+U68 rd126 plot_v1
+U69 rd119 plot_v1
+U59 rd120 plot_v1
+U75 rd125 plot_v1
+U58 rd127 plot_v1
+U38 rd122 plot_v1
+U16 rd124 plot_v1
+U27 rd123 plot_v1
+U49 rd121 plot_v1
+U6 Net-_U3-Pad61_ Net-_U3-Pad62_ Net-_U3-Pad63_ Net-_U3-Pad64_ Net-_U3-Pad65_ Net-_U3-Pad66_ Net-_U3-Pad67_ Net-_U3-Pad68_ rd115 rd114 rd113 rd112 rd111 rd110 rd19 rd18 dac_bridge_8
+U7 Net-_U3-Pad69_ Net-_U3-Pad70_ Net-_U3-Pad71_ Net-_U3-Pad72_ Net-_U3-Pad73_ Net-_U3-Pad74_ Net-_U3-Pad75_ Net-_U3-Pad76_ rd17 rd16 rd15 rd14 rd13 rd12 rd11 rd10 dac_bridge_8
+U28 rd117 plot_v1
+U40 rd110 plot_v1
+U29 rd111 plot_v1
+U18 rd112 plot_v1
+U39 rd116 plot_v1
+U70 rd113 plot_v1
+U50 rd115 plot_v1
+U60 rd114 plot_v1
+U41 rd14 plot_v1
+U30 rd15 plot_v1
+U19 rd16 plot_v1
+U51 rd19 plot_v1
+U61 rd18 plot_v1
+U52 rd13 plot_v1
+U62 rd12 plot_v1
+U71 rd17 plot_v1
+U72 rd11 plot_v1
+U20 rd10 plot_v1
+U5 Net-_U3-Pad53_ Net-_U3-Pad54_ Net-_U3-Pad55_ Net-_U3-Pad56_ Net-_U3-Pad57_ Net-_U3-Pad58_ Net-_U3-Pad59_ Net-_U3-Pad60_ rd123 rd122 rd121 rd120 rd119 rd118 rd117 rd116 dac_bridge_8
+U17 rd118 plot_v1
+U4 Net-_U3-Pad45_ Net-_U3-Pad46_ Net-_U3-Pad47_ Net-_U3-Pad48_ Net-_U3-Pad49_ Net-_U3-Pad50_ Net-_U3-Pad51_ Net-_U3-Pad52_ rd131 rd130 rd129 rd128 rd127 rd126 rd125 rd124 dac_bridge_8
+U55 rd24 plot_v1
+U34 rd21 plot_v1
+U45 rd20 plot_v1
+U65 rd23 plot_v1
+U23 rd22 plot_v1
+U44 rd25 plot_v1
+U33 rd26 plot_v1
+U22 rd27 plot_v1
+U14 rd28 plot_v1
+U3 Net-_U2-Pad2_ GND Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U3-Pad45_ Net-_U3-Pad46_ Net-_U3-Pad47_ Net-_U3-Pad48_ Net-_U3-Pad49_ Net-_U3-Pad50_ Net-_U3-Pad51_ Net-_U3-Pad52_ Net-_U3-Pad53_ Net-_U3-Pad54_ Net-_U3-Pad55_ Net-_U3-Pad56_ Net-_U3-Pad57_ Net-_U3-Pad58_ Net-_U3-Pad59_ Net-_U3-Pad60_ Net-_U3-Pad61_ Net-_U3-Pad62_ Net-_U3-Pad63_ Net-_U3-Pad64_ Net-_U3-Pad65_ Net-_U3-Pad66_ Net-_U3-Pad67_ Net-_U3-Pad68_ Net-_U3-Pad69_ Net-_U3-Pad70_ Net-_U3-Pad71_ Net-_U3-Pad72_ Net-_U3-Pad73_ Net-_U3-Pad74_ Net-_U3-Pad75_ Net-_U3-Pad76_ Net-_U3-Pad77_ Net-_U3-Pad78_ Net-_U3-Pad79_ Net-_U3-Pad80_ Net-_U3-Pad81_ Net-_U3-Pad82_ Net-_U3-Pad83_ Net-_U3-Pad84_ Net-_U3-Pad85_ Net-_U3-Pad86_ Net-_U3-Pad87_ Net-_U3-Pad88_ Net-_U3-Pad89_ Net-_U3-Pad90_ Net-_U3-Pad91_ Net-_U3-Pad92_ Net-_U10-Pad1_ Net-_U10-Pad2_ Net-_U10-Pad3_ Net-_U10-Pad4_ Net-_U10-Pad5_ Net-_U10-Pad6_ Net-_U10-Pad7_ Net-_U10-Pad8_ Net-_U11-Pad1_ Net-_U11-Pad2_ Net-_U11-Pad3_ Net-_U11-Pad4_ Net-_U11-Pad5_ Net-_U11-Pad6_ Net-_U11-Pad7_ Net-_U11-Pad8_ multiportregisterfile
+U8 Net-_U3-Pad77_ Net-_U3-Pad78_ Net-_U3-Pad79_ Net-_U3-Pad80_ Net-_U3-Pad81_ Net-_U3-Pad82_ Net-_U3-Pad83_ Net-_U3-Pad84_ rd231 rd230 rd229 rd228 rd227 rd226 rd225 rd224 dac_bridge_8
+U11 Net-_U11-Pad1_ Net-_U11-Pad2_ Net-_U11-Pad3_ Net-_U11-Pad4_ Net-_U11-Pad5_ Net-_U11-Pad6_ Net-_U11-Pad7_ Net-_U11-Pad8_ rd27 rd26 rd25 rd24 rd23 rd22 rd21 rd20 dac_bridge_8
+U10 Net-_U10-Pad1_ Net-_U10-Pad2_ Net-_U10-Pad3_ Net-_U10-Pad4_ Net-_U10-Pad5_ Net-_U10-Pad6_ Net-_U10-Pad7_ Net-_U10-Pad8_ rd215 rd214 rd213 rd212 rd211 rd210 rd29 rd28 dac_bridge_8
+U9 Net-_U3-Pad85_ Net-_U3-Pad86_ Net-_U3-Pad87_ Net-_U3-Pad88_ Net-_U3-Pad89_ Net-_U3-Pad90_ Net-_U3-Pad91_ Net-_U3-Pad92_ rd223 rd222 rd221 rd220 rd219 rd218 rd217 rd216 dac_bridge_8
+U43 rd224 plot_v1
+U32 rd225 plot_v1
+U21 rd226 plot_v1
+U73 rd227 plot_v1
+U63 rd228 plot_v1
+U42 rd230 plot_v1
+U53 rd229 plot_v1
+U31 rd231 plot_v1
+U12 rd220 plot_v1
+U46 rd217 plot_v1
+U24 rd219 plot_v1
+U35 rd218 plot_v1
+U54 rd223 plot_v1
+U64 rd222 plot_v1
+U74 rd221 plot_v1
+U57 rd210 plot_v1
+U66 rd215 plot_v1
+U56 rd216 plot_v1
+U47 rd211 plot_v1
+U67 rd29 plot_v1
+U25 rd213 plot_v1
+U36 rd212 plot_v1
+U13 rd214 plot_v1
+.end

@@ -1,0 +1,126 @@
+.title KiCad schematic
+v1 clk GND pulse
+U2 clk Net-_U2-Pad2_ adc_bridge_1
+U1 clk plot_v1
+U61 w27 plot_v1
+U45 w28 plot_v1
+U29 w29 plot_v1
+U93 w25 plot_v1
+U77 w26 plot_v1
+U109 w24 plot_v1
+U90 a13 plot_v1
+U122 a11 plot_v1
+U91 a6 plot_v1
+U75 a7 plot_v1
+U106 a12 plot_v1
+U107 a5 plot_v1
+U60 a1 plot_v1
+U92 w31 plot_v1
+U76 a0 plot_v1
+U123 a4 plot_v1
+U108 w30 plot_v1
+U28 a3 plot_v1
+U44 a2 plot_v1
+U43 a9 plot_v1
+U27 a10 plot_v1
+U59 a8 plot_v1
+U88 a27 plot_v1
+U56 a29 plot_v1
+U72 a28 plot_v1
+U40 a30 plot_v1
+U24 a31 plot_v1
+U65 rd0 plot_v1
+U20 rd3 plot_v1
+U49 rd1 plot_v1
+U33 rd2 plot_v1
+U97 done plot_v1
+U81 busy plot_v1
+U113 error plot_v1
+U112 rd4 plot_v1
+U96 rd5 plot_v1
+U80 rd6 plot_v1
+U64 rd7 plot_v1
+U89 a20 plot_v1
+U104 a26 plot_v1
+U121 a18 plot_v1
+U120 a25 plot_v1
+U105 a19 plot_v1
+U73 a21 plot_v1
+U25 a24 plot_v1
+U57 a22 plot_v1
+U41 a23 plot_v1
+U55 rd22 plot_v1
+U23 rd24 plot_v1
+U39 rd23 plot_v1
+U102 rd26 plot_v1
+U71 rd21 plot_v1
+U87 rd20 plot_v1
+U103 rd19 plot_v1
+U86 rd27 plot_v1
+U70 rd28 plot_v1
+U118 rd25 plot_v1
+U119 rd18 plot_v1
+U54 rd29 plot_v1
+U22 rd31 plot_v1
+U38 rd30 plot_v1
+U47 rd15 plot_v1
+U18 rd17 plot_v1
+U31 rd16 plot_v1
+U48 rd8 plot_v1
+U32 rd9 plot_v1
+U19 rd10 plot_v1
+U79 rd13 plot_v1
+U63 rd14 plot_v1
+U111 rd11 plot_v1
+U95 rd12 plot_v1
+U17 Net-_U17-Pad1_ Net-_U17-Pad2_ Net-_U17-Pad3_ Net-_U17-Pad4_ Net-_U17-Pad5_ Net-_U17-Pad6_ Net-_U17-Pad7_ Net-_U17-Pad8_ w2 w1 w0 s3 s2 s1 s0 we dac_bridge_8
+U16 Net-_U16-Pad1_ Net-_U16-Pad2_ Net-_U16-Pad3_ Net-_U16-Pad4_ Net-_U16-Pad5_ Net-_U16-Pad6_ Net-_U16-Pad7_ Net-_U16-Pad8_ w10 w09 w8 w7 w6 w5 w4 w3 dac_bridge_8
+U15 Net-_U15-Pad1_ Net-_U15-Pad2_ Net-_U15-Pad3_ Net-_U15-Pad4_ Net-_U15-Pad5_ Net-_U15-Pad6_ Net-_U15-Pad7_ Net-_U15-Pad8_ w18 w17 w16 w15 w14 w13 w12 w11 dac_bridge_8
+U13 Net-_U13-Pad1_ Net-_U13-Pad2_ Net-_U13-Pad3_ Net-_U13-Pad4_ Net-_U13-Pad5_ Net-_U13-Pad6_ Net-_U13-Pad7_ Net-_U13-Pad8_ a2 a1 a0 w31 w30 w29 w28 w27 dac_bridge_8
+U14 Net-_U14-Pad1_ Net-_U14-Pad2_ Net-_U14-Pad3_ Net-_U14-Pad4_ Net-_U14-Pad5_ Net-_U14-Pad6_ Net-_U14-Pad7_ Net-_U14-Pad8_ w26 w25 w24 w23 w22 w21 w20 w19 dac_bridge_8
+U6 Net-_U3-Pad111_ Net-_U3-Pad112_ Net-_U3-Pad113_ Net-_U3-Pad114_ Net-_U3-Pad115_ Net-_U3-Pad116_ Net-_U3-Pad117_ Net-_U3-Pad118_ rd23 rd22 rd21 rd20 rd19 rd18 rd17 rd16 dac_bridge_8
+U8 Net-_U3-Pad127_ Net-_U3-Pad128_ Net-_U3-Pad129_ Net-_U3-Pad130_ Net-_U3-Pad131_ Net-_U3-Pad132_ Net-_U3-Pad133_ Net-_U3-Pad134_ rd7 rd6 rd5 rd4 rd3 rd2 rd1 rd0 dac_bridge_8
+U11 Net-_U11-Pad1_ Net-_U11-Pad2_ Net-_U11-Pad3_ Net-_U11-Pad4_ Net-_U11-Pad5_ Net-_U11-Pad6_ Net-_U11-Pad7_ Net-_U11-Pad8_ a18 a17 a16 a15 a14 a13 a12 a11 dac_bridge_8
+U10 Net-_U10-Pad1_ Net-_U10-Pad2_ Net-_U10-Pad3_ Net-_U10-Pad4_ Net-_U10-Pad5_ Net-_U10-Pad6_ Net-_U10-Pad7_ Net-_U10-Pad8_ a26 a25 a24 a23 a22 a21 a20 a19 dac_bridge_8
+U9 Net-_U3-Pad135_ Net-_U3-Pad136_ Net-_U3-Pad137_ Net-_U3-Pad138_ Net-_U3-Pad139_ Net-_U3-Pad140_ Net-_U3-Pad141_ Net-_U3-Pad142_ busy done error a31 a30 a29 a28 a27 dac_bridge_8
+U12 Net-_U12-Pad1_ Net-_U12-Pad2_ Net-_U12-Pad3_ Net-_U12-Pad4_ Net-_U12-Pad5_ Net-_U12-Pad6_ Net-_U12-Pad7_ Net-_U12-Pad8_ a10 a9 a8 a7 a6 a5 a4 a3 dac_bridge_8
+U7 Net-_U3-Pad119_ Net-_U3-Pad120_ Net-_U3-Pad121_ Net-_U3-Pad122_ Net-_U3-Pad123_ Net-_U3-Pad124_ Net-_U3-Pad125_ Net-_U3-Pad126_ rd15 rd14 rd13 rd12 rd11 rd10 rd9 rd8 dac_bridge_8
+U68 w3 plot_v1
+U5 Net-_U3-Pad103_ Net-_U3-Pad104_ Net-_U3-Pad105_ Net-_U3-Pad106_ Net-_U3-Pad107_ Net-_U3-Pad108_ Net-_U3-Pad109_ Net-_U3-Pad110_ rd31 rd30 rd29 rd28 rd27 rd26 rd25 rd24 dac_bridge_8
+U4 Net-_U3-Pad207_ Net-_U3-Pad208_ cyc stb dac_bridge_2
+U3 Net-_U2-Pad2_ GND Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U3-Pad103_ Net-_U3-Pad104_ Net-_U3-Pad105_ Net-_U3-Pad106_ Net-_U3-Pad107_ Net-_U3-Pad108_ Net-_U3-Pad109_ Net-_U3-Pad110_ Net-_U3-Pad111_ Net-_U3-Pad112_ Net-_U3-Pad113_ Net-_U3-Pad114_ Net-_U3-Pad115_ Net-_U3-Pad116_ Net-_U3-Pad117_ Net-_U3-Pad118_ Net-_U3-Pad119_ Net-_U3-Pad120_ Net-_U3-Pad121_ Net-_U3-Pad122_ Net-_U3-Pad123_ Net-_U3-Pad124_ Net-_U3-Pad125_ Net-_U3-Pad126_ Net-_U3-Pad127_ Net-_U3-Pad128_ Net-_U3-Pad129_ Net-_U3-Pad130_ Net-_U3-Pad131_ Net-_U3-Pad132_ Net-_U3-Pad133_ Net-_U3-Pad134_ Net-_U3-Pad135_ Net-_U3-Pad136_ Net-_U3-Pad137_ Net-_U3-Pad138_ Net-_U3-Pad139_ Net-_U3-Pad140_ Net-_U3-Pad141_ Net-_U3-Pad142_ Net-_U10-Pad1_ Net-_U10-Pad2_ Net-_U10-Pad3_ Net-_U10-Pad4_ Net-_U10-Pad5_ Net-_U10-Pad6_ Net-_U10-Pad7_ Net-_U10-Pad8_ Net-_U11-Pad1_ Net-_U11-Pad2_ Net-_U11-Pad3_ Net-_U11-Pad4_ Net-_U11-Pad5_ Net-_U11-Pad6_ Net-_U11-Pad7_ Net-_U11-Pad8_ Net-_U12-Pad1_ Net-_U12-Pad2_ Net-_U12-Pad3_ Net-_U12-Pad4_ Net-_U12-Pad5_ Net-_U12-Pad6_ Net-_U12-Pad7_ Net-_U12-Pad8_ Net-_U13-Pad1_ Net-_U13-Pad2_ Net-_U13-Pad3_ Net-_U13-Pad4_ Net-_U13-Pad5_ Net-_U13-Pad6_ Net-_U13-Pad7_ Net-_U13-Pad8_ Net-_U14-Pad1_ Net-_U14-Pad2_ Net-_U14-Pad3_ Net-_U14-Pad4_ Net-_U14-Pad5_ Net-_U14-Pad6_ Net-_U14-Pad7_ Net-_U14-Pad8_ Net-_U15-Pad1_ Net-_U15-Pad2_ Net-_U15-Pad3_ Net-_U15-Pad4_ Net-_U15-Pad5_ Net-_U15-Pad6_ Net-_U15-Pad7_ Net-_U15-Pad8_ Net-_U16-Pad1_ Net-_U16-Pad2_ Net-_U16-Pad3_ Net-_U16-Pad4_ Net-_U16-Pad5_ Net-_U16-Pad6_ Net-_U16-Pad7_ Net-_U16-Pad8_ Net-_U17-Pad1_ Net-_U17-Pad2_ Net-_U17-Pad3_ Net-_U17-Pad4_ Net-_U17-Pad5_ Net-_U17-Pad6_ Net-_U17-Pad7_ Net-_U17-Pad8_ Net-_U3-Pad207_ Net-_U3-Pad208_ wishbone_master
+U42 a16 plot_v1
+U58 a15 plot_v1
+U74 a14 plot_v1
+U26 a17 plot_v1
+U101 we plot_v1
+U100 w1 plot_v1
+U116 w0 plot_v1
+U117 cyc plot_v1
+U84 w2 plot_v1
+U85 s0 plot_v1
+U37 s3 plot_v1
+U53 s2 plot_v1
+U69 s1 plot_v1
+U21 stb plot_v1
+U35 w11 plot_v1
+U115 w6 plot_v1
+U83 w8 plot_v1
+U67 w09 plot_v1
+U99 w7 plot_v1
+U114 w12 plot_v1
+U51 w10 plot_v1
+U52 w4 plot_v1
+U36 w5 plot_v1
+U34 w17 plot_v1
+U98 w13 plot_v1
+U82 w14 plot_v1
+U50 w16 plot_v1
+U66 w15 plot_v1
+U30 w23 plot_v1
+U94 w19 plot_v1
+U110 w18 plot_v1
+U78 w20 plot_v1
+U46 w22 plot_v1
+U62 w21 plot_v1
+.end

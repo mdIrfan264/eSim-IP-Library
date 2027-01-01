@@ -1,0 +1,119 @@
+.title KiCad schematic
+U101 rd27 plot_v1
+U70 rd23 plot_v1
+U86 rd22 plot_v1
+U102 rd21 plot_v1
+U85 rd28 plot_v1
+U20 rd20 plot_v1
+U53 rd24 plot_v1
+U19 rd26 plot_v1
+U36 rd25 plot_v1
+U6 Net-_U3-Pad77_ Net-_U3-Pad78_ Net-_U3-Pad79_ Net-_U3-Pad80_ Net-_U3-Pad81_ Net-_U3-Pad82_ Net-_U3-Pad83_ Net-_U3-Pad84_ rd24 rd23 rd22 rd21 rd20 rd19 rd18 rd17 dac_bridge_8
+U37 rd19 plot_v1
+U7 Net-_U3-Pad85_ Net-_U3-Pad86_ Net-_U3-Pad87_ Net-_U3-Pad88_ Net-_U3-Pad89_ Net-_U3-Pad90_ Net-_U3-Pad91_ Net-_U3-Pad92_ rd16 rd15 rd14 rd13 rd12 rd11 rd10 rd9 dac_bridge_8
+U21 rd14 plot_v1
+U103 rd15 plot_v1
+U87 rd16 plot_v1
+U71 rd17 plot_v1
+U54 rd18 plot_v1
+U38 rd13 plot_v1
+U55 rd12 plot_v1
+U104 rd9 plot_v1
+U88 rd10 plot_v1
+U72 rd11 plot_v1
+U2 clk Net-_U2-Pad2_ adc_bridge_1
+U1 clk plot_v1
+v1 clk GND pulse
+U5 Net-_U3-Pad69_ Net-_U3-Pad70_ Net-_U3-Pad71_ Net-_U3-Pad72_ Net-_U3-Pad73_ Net-_U3-Pad74_ Net-_U3-Pad75_ Net-_U3-Pad76_ rdy rd31 rd30 rd29 rd28 rd27 rd26 rd25 dac_bridge_8
+U60 a17 plot_v1
+U77 a16 plot_v1
+U27 a13 plot_v1
+U4 Net-_U3-Pad165_ Net-_U3-Pad166_ Net-_U3-Pad167_ Net-_U3-Pad168_ wd3 wd2 wd1 wd0 dac_bridge_4
+U11 Net-_U11-Pad1_ Net-_U11-Pad2_ Net-_U11-Pad3_ Net-_U11-Pad4_ Net-_U11-Pad5_ Net-_U11-Pad6_ Net-_U11-Pad7_ Net-_U11-Pad8_ a19 a18 a17 a16 a15 a14 a13 a12 dac_bridge_8
+U3 Net-_U2-Pad2_ GND Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U3-Pad69_ Net-_U3-Pad70_ Net-_U3-Pad71_ Net-_U3-Pad72_ Net-_U3-Pad73_ Net-_U3-Pad74_ Net-_U3-Pad75_ Net-_U3-Pad76_ Net-_U3-Pad77_ Net-_U3-Pad78_ Net-_U3-Pad79_ Net-_U3-Pad80_ Net-_U3-Pad81_ Net-_U3-Pad82_ Net-_U3-Pad83_ Net-_U3-Pad84_ Net-_U3-Pad85_ Net-_U3-Pad86_ Net-_U3-Pad87_ Net-_U3-Pad88_ Net-_U3-Pad89_ Net-_U3-Pad90_ Net-_U3-Pad91_ Net-_U3-Pad92_ Net-_U3-Pad93_ Net-_U3-Pad94_ Net-_U3-Pad95_ Net-_U3-Pad96_ Net-_U3-Pad97_ Net-_U3-Pad98_ Net-_U3-Pad99_ Net-_U3-Pad100_ Net-_U3-Pad101_ Net-_U3-Pad102_ Net-_U3-Pad103_ Net-_U3-Pad104_ Net-_U3-Pad105_ Net-_U3-Pad106_ Net-_U3-Pad107_ Net-_U3-Pad108_ Net-_U10-Pad1_ Net-_U10-Pad2_ Net-_U10-Pad3_ Net-_U10-Pad4_ Net-_U10-Pad5_ Net-_U10-Pad6_ Net-_U10-Pad7_ Net-_U10-Pad8_ Net-_U11-Pad1_ Net-_U11-Pad2_ Net-_U11-Pad3_ Net-_U11-Pad4_ Net-_U11-Pad5_ Net-_U11-Pad6_ Net-_U11-Pad7_ Net-_U11-Pad8_ Net-_U12-Pad1_ Net-_U12-Pad2_ Net-_U12-Pad3_ Net-_U12-Pad4_ Net-_U12-Pad5_ Net-_U12-Pad6_ Net-_U12-Pad7_ Net-_U12-Pad8_ Net-_U13-Pad1_ Net-_U13-Pad2_ Net-_U13-Pad3_ Net-_U13-Pad4_ Net-_U13-Pad5_ Net-_U13-Pad6_ Net-_U13-Pad7_ Net-_U13-Pad8_ Net-_U14-Pad1_ Net-_U14-Pad2_ Net-_U14-Pad3_ Net-_U14-Pad4_ Net-_U14-Pad5_ Net-_U14-Pad6_ Net-_U14-Pad7_ Net-_U14-Pad8_ Net-_U15-Pad1_ Net-_U15-Pad2_ Net-_U15-Pad3_ Net-_U15-Pad4_ Net-_U15-Pad5_ Net-_U15-Pad6_ Net-_U15-Pad7_ Net-_U15-Pad8_ Net-_U16-Pad1_ Net-_U16-Pad2_ Net-_U16-Pad3_ Net-_U16-Pad4_ Net-_U16-Pad5_ Net-_U16-Pad6_ Net-_U16-Pad7_ Net-_U16-Pad8_ Net-_U3-Pad165_ Net-_U3-Pad166_ Net-_U3-Pad167_ Net-_U3-Pad168_ writebackcachecontroller1
+U12 Net-_U12-Pad1_ Net-_U12-Pad2_ Net-_U12-Pad3_ Net-_U12-Pad4_ Net-_U12-Pad5_ Net-_U12-Pad6_ Net-_U12-Pad7_ Net-_U12-Pad8_ a11 a10 a9 a8 a7 a6 a5 a4 dac_bridge_8
+U13 Net-_U13-Pad1_ Net-_U13-Pad2_ Net-_U13-Pad3_ Net-_U13-Pad4_ Net-_U13-Pad5_ Net-_U13-Pad6_ Net-_U13-Pad7_ Net-_U13-Pad8_ a3 a2 a1 a0 wd31 wd30 wr29 wd28 dac_bridge_8
+U69 rd29 plot_v1
+U52 rd30 plot_v1
+U35 rd31 plot_v1
+U18 rdy plot_v1
+U78 a10 plot_v1
+U44 a12 plot_v1
+U61 a11 plot_v1
+U15 Net-_U15-Pad1_ Net-_U15-Pad2_ Net-_U15-Pad3_ Net-_U15-Pad4_ Net-_U15-Pad5_ Net-_U15-Pad6_ Net-_U15-Pad7_ Net-_U15-Pad8_ wd19 wd18 wd17 wd16 wd15 wd14 wd13 wd12 dac_bridge_8
+U14 Net-_U14-Pad1_ Net-_U14-Pad2_ Net-_U14-Pad3_ Net-_U14-Pad4_ Net-_U14-Pad5_ Net-_U14-Pad6_ Net-_U14-Pad7_ Net-_U14-Pad8_ wd27 wd26 wd25 wd24 wd23 wd22 wd21 wd20 dac_bridge_8
+U16 Net-_U16-Pad1_ Net-_U16-Pad2_ Net-_U16-Pad3_ Net-_U16-Pad4_ Net-_U16-Pad5_ Net-_U16-Pad6_ Net-_U16-Pad7_ Net-_U16-Pad8_ wd11 wd10 wd9 wd8 wd7 wd6 wd5 wd4 dac_bridge_8
+U94 a9 plot_v1
+U110 a8 plot_v1
+U28 a7 plot_v1
+U45 a6 plot_v1
+U62 a5 plot_v1
+U79 a4 plot_v1
+U95 a3 plot_v1
+U32 wd15 plot_v1
+U81 wd24 plot_v1
+U113 wd22 plot_v1
+U114 wd16 plot_v1
+U98 wd17 plot_v1
+U82 wd18 plot_v1
+U97 wd23 plot_v1
+U31 wd21 plot_v1
+U48 wd20 plot_v1
+U65 wd19 plot_v1
+U50 wd8 plot_v1
+U67 wd7 plot_v1
+U84 wd6 plot_v1
+U100 wd5 plot_v1
+U116 wd4 plot_v1
+U115 wd10 plot_v1
+U99 wd11 plot_v1
+U51 wd1 plot_v1
+U68 wd0 plot_v1
+U34 wd2 plot_v1
+U17 wd3 plot_v1
+U83 wd12 plot_v1
+U49 wd14 plot_v1
+U66 wd13 plot_v1
+U33 wd9 plot_v1
+U29 a1 plot_v1
+U46 a0 plot_v1
+U112 wd28 plot_v1
+U80 wd30 plot_v1
+U63 wd31 plot_v1
+U96 wr29 plot_v1
+U111 a2 plot_v1
+U47 wd26 plot_v1
+U30 wd27 plot_v1
+U64 wd25 plot_v1
+U107 a26 plot_v1
+U91 a27 plot_v1
+U76 a22 plot_v1
+U108 a20 plot_v1
+U92 a21 plot_v1
+U42 a24 plot_v1
+U59 a23 plot_v1
+U25 a25 plot_v1
+U26 a19 plot_v1
+U43 a18 plot_v1
+U109 a14 plot_v1
+U93 a15 plot_v1
+U8 Net-_U3-Pad93_ Net-_U3-Pad94_ Net-_U3-Pad95_ Net-_U3-Pad96_ Net-_U3-Pad97_ Net-_U3-Pad98_ Net-_U3-Pad99_ Net-_U3-Pad100_ rd8 rd7 rd6 rd5 rd4 rd3 rd2 rd1 dac_bridge_8
+U22 rd8 plot_v1
+U39 rd7 plot_v1
+U56 rd6 plot_v1
+U75 a28 plot_v1
+U58 a29 plot_v1
+U41 a30 plot_v1
+U24 a31 plot_v1
+U89 rd4 plot_v1
+U90 miss plot_v1
+U105 rd3 plot_v1
+U74 hit plot_v1
+U57 rd0 plot_v1
+U73 rd5 plot_v1
+U106 mw plot_v1
+U23 rd2 plot_v1
+U40 rd1 plot_v1
+U9 Net-_U3-Pad101_ Net-_U3-Pad102_ Net-_U3-Pad103_ Net-_U3-Pad104_ Net-_U3-Pad105_ Net-_U3-Pad106_ Net-_U3-Pad107_ Net-_U3-Pad108_ rd0 hit miss mw a31 a30 a29 a28 dac_bridge_8
+U10 Net-_U10-Pad1_ Net-_U10-Pad2_ Net-_U10-Pad3_ Net-_U10-Pad4_ Net-_U10-Pad5_ Net-_U10-Pad6_ Net-_U10-Pad7_ Net-_U10-Pad8_ a27 a26 a25 a24 a23 a22 a21 a20 dac_bridge_8
+.end

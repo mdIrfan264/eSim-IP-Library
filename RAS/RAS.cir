@@ -1,0 +1,45 @@
+.title KiCad schematic
+U2 clk Net-_U2-Pad2_ adc_bridge_1
+U1 clk plot_v1
+v1 clk GND pulse
+U25 a5 plot_v1
+U13 a7 plot_v1
+U19 a6 plot_v1
+U17 a18 plot_v1
+U23 a17 plot_v1
+U11 a19 plot_v1
+U42 a2 plot_v1
+U31 a4 plot_v1
+U37 a3 plot_v1
+U20 a0 plot_v1
+U26 empty plot_v1
+U32 full plot_v1
+U14 a1 plot_v1
+U8 Net-_U3-Pad61_ Net-_U3-Pad62_ Net-_U3-Pad63_ Net-_U3-Pad64_ Net-_U3-Pad65_ Net-_U3-Pad66_ Net-_U3-Pad67_ Net-_U3-Pad68_ a7 a6 a5 a4 a3 a2 a1 a0 dac_bridge_8
+U4 Net-_U3-Pad69_ Net-_U3-Pad70_ empty full dac_bridge_2
+U6 Net-_U3-Pad45_ Net-_U3-Pad46_ Net-_U3-Pad47_ Net-_U3-Pad48_ Net-_U3-Pad49_ Net-_U3-Pad50_ Net-_U3-Pad51_ Net-_U3-Pad52_ a23 a22 a21 a20 a19 a18 a17 a16 dac_bridge_8
+U3 Net-_U2-Pad2_ GND Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U3-Pad37_ Net-_U3-Pad38_ Net-_U3-Pad39_ Net-_U3-Pad40_ Net-_U3-Pad41_ Net-_U3-Pad42_ Net-_U3-Pad43_ Net-_U3-Pad44_ Net-_U3-Pad45_ Net-_U3-Pad46_ Net-_U3-Pad47_ Net-_U3-Pad48_ Net-_U3-Pad49_ Net-_U3-Pad50_ Net-_U3-Pad51_ Net-_U3-Pad52_ Net-_U3-Pad53_ Net-_U3-Pad54_ Net-_U3-Pad55_ Net-_U3-Pad56_ Net-_U3-Pad57_ Net-_U3-Pad58_ Net-_U3-Pad59_ Net-_U3-Pad60_ Net-_U3-Pad61_ Net-_U3-Pad62_ Net-_U3-Pad63_ Net-_U3-Pad64_ Net-_U3-Pad65_ Net-_U3-Pad66_ Net-_U3-Pad67_ Net-_U3-Pad68_ Net-_U3-Pad69_ Net-_U3-Pad70_ return_address_stack
+U5 Net-_U3-Pad37_ Net-_U3-Pad38_ Net-_U3-Pad39_ Net-_U3-Pad40_ Net-_U3-Pad41_ Net-_U3-Pad42_ Net-_U3-Pad43_ Net-_U3-Pad44_ a31 a30 a29 a28 a27 a26 a25 a24 dac_bridge_8
+U7 Net-_U3-Pad53_ Net-_U3-Pad54_ Net-_U3-Pad55_ Net-_U3-Pad56_ Net-_U3-Pad57_ Net-_U3-Pad58_ Net-_U3-Pad59_ Net-_U3-Pad60_ a15 a14 a13 a12 a11 a10 a9 a8 dac_bridge_8
+U10 a25 plot_v1
+U16 a24 plot_v1
+U22 a23 plot_v1
+U34 a21 plot_v1
+U28 a22 plot_v1
+U39 a20 plot_v1
+U33 a27 plot_v1
+U38 a26 plot_v1
+U27 a28 plot_v1
+U9 a31 plot_v1
+U15 a30 plot_v1
+U21 a29 plot_v1
+U29 a16 plot_v1
+U40 a14 plot_v1
+U30 a10 plot_v1
+U36 a9 plot_v1
+U35 a15 plot_v1
+U41 a8 plot_v1
+U24 a11 plot_v1
+U18 a12 plot_v1
+U12 a13 plot_v1
+.end

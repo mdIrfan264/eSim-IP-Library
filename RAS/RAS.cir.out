@@ -1,0 +1,110 @@
+.title kicad schematic
+
+* u2 clk net-_u2-pad2_ adc_bridge_1
+* u1 clk plot_v1
+v1 clk gnd pulse(0v 5v 0.1n 0.1n 0.1n 5n 10n)
+* u25 a5 plot_v1
+* u13 a7 plot_v1
+* u19 a6 plot_v1
+* u17 a18 plot_v1
+* u23 a17 plot_v1
+* u11 a19 plot_v1
+* u42 a2 plot_v1
+* u31 a4 plot_v1
+* u37 a3 plot_v1
+* u20 a0 plot_v1
+* u26 empty plot_v1
+* u32 full plot_v1
+* u14 a1 plot_v1
+* u8 net-_u3-pad61_ net-_u3-pad62_ net-_u3-pad63_ net-_u3-pad64_ net-_u3-pad65_ net-_u3-pad66_ net-_u3-pad67_ net-_u3-pad68_ a7 a6 a5 a4 a3 a2 a1 a0 dac_bridge_8
+* u4 net-_u3-pad69_ net-_u3-pad70_ empty full dac_bridge_2
+* u6 net-_u3-pad45_ net-_u3-pad46_ net-_u3-pad47_ net-_u3-pad48_ net-_u3-pad49_ net-_u3-pad50_ net-_u3-pad51_ net-_u3-pad52_ a23 a22 a21 a20 a19 a18 a17 a16 dac_bridge_8
+* u3 net-_u2-pad2_ gnd net-_u2-pad2_ net-_u2-pad2_ net-_u2-pad2_ net-_u2-pad2_ net-_u2-pad2_ net-_u2-pad2_ net-_u2-pad2_ net-_u2-pad2_ net-_u2-pad2_ net-_u2-pad2_ net-_u2-pad2_ net-_u2-pad2_ net-_u2-pad2_ net-_u2-pad2_ net-_u2-pad2_ net-_u2-pad2_ net-_u2-pad2_ net-_u2-pad2_ net-_u2-pad2_ net-_u2-pad2_ net-_u2-pad2_ net-_u2-pad2_ net-_u2-pad2_ net-_u2-pad2_ net-_u2-pad2_ net-_u2-pad2_ net-_u2-pad2_ net-_u2-pad2_ net-_u2-pad2_ net-_u2-pad2_ net-_u2-pad2_ net-_u2-pad2_ net-_u2-pad2_ net-_u2-pad2_ net-_u3-pad37_ net-_u3-pad38_ net-_u3-pad39_ net-_u3-pad40_ net-_u3-pad41_ net-_u3-pad42_ net-_u3-pad43_ net-_u3-pad44_ net-_u3-pad45_ net-_u3-pad46_ net-_u3-pad47_ net-_u3-pad48_ net-_u3-pad49_ net-_u3-pad50_ net-_u3-pad51_ net-_u3-pad52_ net-_u3-pad53_ net-_u3-pad54_ net-_u3-pad55_ net-_u3-pad56_ net-_u3-pad57_ net-_u3-pad58_ net-_u3-pad59_ net-_u3-pad60_ net-_u3-pad61_ net-_u3-pad62_ net-_u3-pad63_ net-_u3-pad64_ net-_u3-pad65_ net-_u3-pad66_ net-_u3-pad67_ net-_u3-pad68_ net-_u3-pad69_ net-_u3-pad70_ return_address_stack
+* u5 net-_u3-pad37_ net-_u3-pad38_ net-_u3-pad39_ net-_u3-pad40_ net-_u3-pad41_ net-_u3-pad42_ net-_u3-pad43_ net-_u3-pad44_ a31 a30 a29 a28 a27 a26 a25 a24 dac_bridge_8
+* u7 net-_u3-pad53_ net-_u3-pad54_ net-_u3-pad55_ net-_u3-pad56_ net-_u3-pad57_ net-_u3-pad58_ net-_u3-pad59_ net-_u3-pad60_ a15 a14 a13 a12 a11 a10 a9 a8 dac_bridge_8
+* u10 a25 plot_v1
+* u16 a24 plot_v1
+* u22 a23 plot_v1
+* u34 a21 plot_v1
+* u28 a22 plot_v1
+* u39 a20 plot_v1
+* u33 a27 plot_v1
+* u38 a26 plot_v1
+* u27 a28 plot_v1
+* u9 a31 plot_v1
+* u15 a30 plot_v1
+* u21 a29 plot_v1
+* u29 a16 plot_v1
+* u40 a14 plot_v1
+* u30 a10 plot_v1
+* u36 a9 plot_v1
+* u35 a15 plot_v1
+* u41 a8 plot_v1
+* u24 a11 plot_v1
+* u18 a12 plot_v1
+* u12 a13 plot_v1
+a1 [clk ] [net-_u2-pad2_ ] u2
+a2 [net-_u3-pad61_ net-_u3-pad62_ net-_u3-pad63_ net-_u3-pad64_ net-_u3-pad65_ net-_u3-pad66_ net-_u3-pad67_ net-_u3-pad68_ ] [a7 a6 a5 a4 a3 a2 a1 a0 ] u8
+a3 [net-_u3-pad69_ net-_u3-pad70_ ] [empty full ] u4
+a4 [net-_u3-pad45_ net-_u3-pad46_ net-_u3-pad47_ net-_u3-pad48_ net-_u3-pad49_ net-_u3-pad50_ net-_u3-pad51_ net-_u3-pad52_ ] [a23 a22 a21 a20 a19 a18 a17 a16 ] u6
+a5 [net-_u2-pad2_ ] [gnd ] [net-_u2-pad2_ ] [net-_u2-pad2_ ] [net-_u2-pad2_ net-_u2-pad2_ net-_u2-pad2_ net-_u2-pad2_ net-_u2-pad2_ net-_u2-pad2_ net-_u2-pad2_ net-_u2-pad2_ net-_u2-pad2_ net-_u2-pad2_ net-_u2-pad2_ net-_u2-pad2_ net-_u2-pad2_ net-_u2-pad2_ net-_u2-pad2_ net-_u2-pad2_ net-_u2-pad2_ net-_u2-pad2_ net-_u2-pad2_ net-_u2-pad2_ net-_u2-pad2_ net-_u2-pad2_ net-_u2-pad2_ net-_u2-pad2_ net-_u2-pad2_ net-_u2-pad2_ net-_u2-pad2_ net-_u2-pad2_ net-_u2-pad2_ net-_u2-pad2_ net-_u2-pad2_ net-_u2-pad2_ ] [net-_u3-pad37_ net-_u3-pad38_ net-_u3-pad39_ net-_u3-pad40_ net-_u3-pad41_ net-_u3-pad42_ net-_u3-pad43_ net-_u3-pad44_ net-_u3-pad45_ net-_u3-pad46_ net-_u3-pad47_ net-_u3-pad48_ net-_u3-pad49_ net-_u3-pad50_ net-_u3-pad51_ net-_u3-pad52_ net-_u3-pad53_ net-_u3-pad54_ net-_u3-pad55_ net-_u3-pad56_ net-_u3-pad57_ net-_u3-pad58_ net-_u3-pad59_ net-_u3-pad60_ net-_u3-pad61_ net-_u3-pad62_ net-_u3-pad63_ net-_u3-pad64_ net-_u3-pad65_ net-_u3-pad66_ net-_u3-pad67_ net-_u3-pad68_ ] [net-_u3-pad69_ ] [net-_u3-pad70_ ] u3
+a6 [net-_u3-pad37_ net-_u3-pad38_ net-_u3-pad39_ net-_u3-pad40_ net-_u3-pad41_ net-_u3-pad42_ net-_u3-pad43_ net-_u3-pad44_ ] [a31 a30 a29 a28 a27 a26 a25 a24 ] u5
+a7 [net-_u3-pad53_ net-_u3-pad54_ net-_u3-pad55_ net-_u3-pad56_ net-_u3-pad57_ net-_u3-pad58_ net-_u3-pad59_ net-_u3-pad60_ ] [a15 a14 a13 a12 a11 a10 a9 a8 ] u7
+* Schematic Name:                             adc_bridge_1, Ngspice Name: adc_bridge
+.model u2 adc_bridge(in_low=1.0 in_high=2.0 rise_delay=1.0e-9 fall_delay=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_8, Ngspice Name: dac_bridge
+.model u8 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_2, Ngspice Name: dac_bridge
+.model u4 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_8, Ngspice Name: dac_bridge
+.model u6 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             return_address_stack, Ngspice Name: return_address_stack
+.model u3 return_address_stack(rise_delay=1.0e-9 fall_delay=1.0e-9 input_load=1.0e-12 instance_id=1 ) 
+* Schematic Name:                             dac_bridge_8, Ngspice Name: dac_bridge
+.model u5 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+* Schematic Name:                             dac_bridge_8, Ngspice Name: dac_bridge
+.model u7 dac_bridge(out_low=0.0 out_high=5.0 out_undef=0.5 input_load=1.0e-12 t_rise=1.0e-9 t_fall=1.0e-9 ) 
+.tran 0.1e-09 100e-09 0e-09
+
+* Control Statements 
+.control
+run
+print allv > plot_data_v.txt
+print alli > plot_data_i.txt
+plot v(clk)
+plot v(a5)
+plot v(a7)
+plot v(a6)
+plot v(a18)
+plot v(a17)
+plot v(a19)
+plot v(a2)
+plot v(a4)
+plot v(a3)
+plot v(a0)
+plot v(empty)
+plot v(full)
+plot v(a1)
+plot v(a25)
+plot v(a24)
+plot v(a23)
+plot v(a21)
+plot v(a22)
+plot v(a20)
+plot v(a27)
+plot v(a26)
+plot v(a28)
+plot v(a31)
+plot v(a30)
+plot v(a29)
+plot v(a16)
+plot v(a14)
+plot v(a10)
+plot v(a9)
+plot v(a15)
+plot v(a8)
+plot v(a11)
+plot v(a12)
+plot v(a13)
+.endc
+.end

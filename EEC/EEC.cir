@@ -1,0 +1,19 @@
+.title KiCad schematic
+U14 uncorrectable plot_v1
+U11 corrected plot_v1
+U16 d0 plot_v1
+U8 valid plot_v1
+U13 d1 plot_v1
+U10 d2 plot_v1
+U15 d4 plot_v1
+U7 d3 plot_v1
+U12 d5 plot_v1
+U6 d7 plot_v1
+U9 d6 plot_v1
+U2 clk Net-_U2-Pad2_ adc_bridge_1
+U1 clk plot_v1
+v1 clk GND pulse
+U4 Net-_U3-Pad13_ Net-_U3-Pad14_ Net-_U3-Pad15_ Net-_U3-Pad16_ Net-_U3-Pad17_ Net-_U3-Pad18_ Net-_U3-Pad19_ Net-_U3-Pad20_ d7 d6 d5 d4 d3 d2 d1 d0 dac_bridge_8
+U5 Net-_U3-Pad21_ Net-_U3-Pad22_ Net-_U3-Pad23_ valid corrected uncorrectable dac_bridge_3
+U3 Net-_U2-Pad2_ GND Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U3-Pad13_ Net-_U3-Pad14_ Net-_U3-Pad15_ Net-_U3-Pad16_ Net-_U3-Pad17_ Net-_U3-Pad18_ Net-_U3-Pad19_ Net-_U3-Pad20_ Net-_U3-Pad21_ Net-_U3-Pad22_ Net-_U3-Pad23_ ecc_sec_ded_controller
+.end

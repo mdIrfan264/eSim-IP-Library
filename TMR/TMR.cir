@@ -1,0 +1,18 @@
+.title KiCad schematic
+U5 Net-_U3-Pad15_ Net-_U3-Pad16_ Net-_U3-Pad17_ Net-_U3-Pad18_ Net-_U3-Pad19_ Net-_U3-Pad20_ Net-_U3-Pad21_ Net-_U3-Pad22_ d7 d6 d5 d4 d3 d2 d1 d0 dac_bridge_8
+U3 Net-_U2-Pad2_ GND Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U2-Pad2_ Net-_U3-Pad15_ Net-_U3-Pad16_ Net-_U3-Pad17_ Net-_U3-Pad18_ Net-_U3-Pad19_ Net-_U3-Pad20_ Net-_U3-Pad21_ Net-_U3-Pad22_ Net-_U3-Pad23_ Net-_U3-Pad24_ tmr_controller
+U4 Net-_U3-Pad23_ Net-_U3-Pad24_ valid fault dac_bridge_2
+v1 clk GND pulse
+U2 clk Net-_U2-Pad2_ adc_bridge_1
+U1 clk plot_v1
+U8 d6 plot_v1
+U6 d7 plot_v1
+U9 d1 plot_v1
+U7 d2 plot_v1
+U11 d0 plot_v1
+U13 valid plot_v1
+U15 fault plot_v1
+U14 d3 plot_v1
+U10 d5 plot_v1
+U12 d4 plot_v1
+.end
